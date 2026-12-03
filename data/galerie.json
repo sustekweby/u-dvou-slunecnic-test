@@ -323,12 +323,6 @@
       "popis": "Jednohubky na raut",
       "kategorie": "jidlo",
       "tvar": "normalni"
-    },
-    {
-      "kategorie": "venku",
-      "tvar": "normalni",
-      "obrazek": "img/uploads/image1_0.jpg",
-      "popis": "neger"
     }
   ]
 }
