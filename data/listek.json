@@ -1,0 +1,1000 @@
+{
+  "zalozky": [
+    {
+      "nazev": "Hlavní jídla",
+      "skupiny": [
+        {
+          "nazev": "Studené předkrmy",
+          "polozky": [
+            {
+              "gramaz": "50 g",
+              "nazev": "Hovězí carpaccio s olivovým olejem, kapary a parmazánem",
+              "poznamka": "",
+              "cena": "129"
+            }
+          ]
+        },
+        {
+          "nazev": "Polévky",
+          "polozky": [
+            {
+              "gramaz": "0,25 l",
+              "nazev": "Slepičí vývar z kostí s masem, zeleninou a nudlemi",
+              "poznamka": "",
+              "cena": "69"
+            },
+            {
+              "gramaz": "0,25 l",
+              "nazev": "Tradiční valašská kyselice",
+              "poznamka": "",
+              "cena": "69"
+            },
+            {
+              "gramaz": "",
+              "nazev": "Víkendová",
+              "poznamka": "dle nabídky",
+              "cena": "69"
+            }
+          ]
+        },
+        {
+          "nazev": "Speciality na dřevěném uhlí",
+          "polozky": [
+            {
+              "gramaz": "250 g",
+              "nazev": "Biftek z hovězí svíčkové – flákota",
+              "poznamka": "",
+              "cena": "369"
+            },
+            {
+              "gramaz": "250 g",
+              "nazev": "Valašská panenka s flambovanou švestkovou omáčkou",
+              "poznamka": "vepřová panenka plněná sušenou švestkou, slanina, klobása, cibule",
+              "cena": "219"
+            },
+            {
+              "gramaz": "300 g",
+              "nazev": "Chalupářská bašta",
+              "poznamka": "marinovaná vepřová krkovička",
+              "cena": "199"
+            },
+            {
+              "gramaz": "500 g",
+              "nazev": "Vepřová žebra na grilu s křenem, hořčicí a chlebem",
+              "poznamka": "",
+              "cena": "229"
+            },
+            {
+              "gramaz": "200 g",
+              "nazev": "Steak z lososa",
+              "poznamka": "",
+              "cena": "279"
+            },
+            {
+              "gramaz": "200 g",
+              "nazev": "Špikované kuřecí prsíčko anglickou slaninou s krémovou koňakovo-pepřovou omáčkou",
+              "poznamka": "",
+              "cena": "199"
+            }
+          ]
+        },
+        {
+          "nazev": "Doporučujeme k jídlům na grilu",
+          "polozky": [
+            {
+              "gramaz": "",
+              "nazev": "Grilovaná zelenina",
+              "poznamka": "",
+              "cena": "69"
+            },
+            {
+              "gramaz": "",
+              "nazev": "Fazolové lusky s anglickou slaninou a česnekem",
+              "poznamka": "",
+              "cena": "69"
+            }
+          ]
+        },
+        {
+          "nazev": "Studené omáčky",
+          "polozky": [
+            {
+              "gramaz": "",
+              "nazev": "Ďábelská",
+              "poznamka": "",
+              "cena": "29"
+            },
+            {
+              "gramaz": "",
+              "nazev": "Tatarská",
+              "poznamka": "",
+              "cena": "29"
+            },
+            {
+              "gramaz": "",
+              "nazev": "Česnekový dresink",
+              "poznamka": "",
+              "cena": "29"
+            }
+          ]
+        },
+        {
+          "nazev": "Teplé omáčky",
+          "polozky": [
+            {
+              "gramaz": "",
+              "nazev": "Omáčka z lesních hub",
+              "poznamka": "",
+              "cena": "39"
+            },
+            {
+              "gramaz": "",
+              "nazev": "Koňakovo-pepřová",
+              "poznamka": "",
+              "cena": "39"
+            }
+          ]
+        },
+        {
+          "nazev": "Domácí kuchyně a bezmasá jídla",
+          "polozky": [
+            {
+              "gramaz": "150 g",
+              "nazev": "Svíčková na smetaně s brusinkami a domácí šlehačkou, houskový knedlík",
+              "poznamka": "",
+              "cena": "199"
+            },
+            {
+              "gramaz": "100 g",
+              "nazev": "Smažený sýr, vařené brambory, tatarská omáčka",
+              "poznamka": "",
+              "cena": "179"
+            },
+            {
+              "gramaz": "100 g",
+              "nazev": "Smažený hermelín, vařené brambory, tatarská omáčka",
+              "poznamka": "",
+              "cena": "179"
+            },
+            {
+              "gramaz": "300 g",
+              "nazev": "Hříbkové krémové rizoto sypané parmazánem",
+              "poznamka": "",
+              "cena": "179"
+            },
+            {
+              "gramaz": "150 g",
+              "nazev": "Anglický roastbeef, vařené brambory, tatarská omáčka",
+              "poznamka": "",
+              "cena": "229"
+            }
+          ]
+        },
+        {
+          "nazev": "Jídla z kuřecího a vepřového masa",
+          "polozky": [
+            {
+              "gramaz": "150 g",
+              "nazev": "Gratinované kuřecí prsíčko s mozzarellou a rajčetem",
+              "poznamka": "doporučená příloha: steakové hranolky",
+              "cena": "179"
+            },
+            {
+              "gramaz": "150 g",
+              "nazev": "Kuřecí směs se zeleninou v domácím bramboráku",
+              "poznamka": "",
+              "cena": "199"
+            },
+            {
+              "gramaz": "150 g",
+              "nazev": "Smažená kuřecí kapsa plněná šunkou a sýrem",
+              "poznamka": "doporučená příloha: vařené brambory s máslem",
+              "cena": "179"
+            },
+            {
+              "gramaz": "150 g",
+              "nazev": "Smažený kuřecí řízek",
+              "poznamka": "doporučená příloha: vařené brambory s máslem",
+              "cena": "139"
+            },
+            {
+              "gramaz": "150 g",
+              "nazev": "Medailonky z panenky na hříbkovém ragú se smetanou",
+              "poznamka": "doporučená příloha: steakové hranolky",
+              "cena": "179"
+            },
+            {
+              "gramaz": "150 g",
+              "nazev": "Medailonky z panenky na špekových fazolkách",
+              "poznamka": "doporučená příloha: opékané brambory",
+              "cena": "179"
+            },
+            {
+              "gramaz": "150 g",
+              "nazev": "Smažený řízek z krkovičky",
+              "poznamka": "doporučená příloha: šťouchané brambory",
+              "cena": "139"
+            }
+          ]
+        },
+        {
+          "nazev": "Studená jídla",
+          "polozky": [
+            {
+              "gramaz": "150 g",
+              "nazev": "Tatarský biftek z hovězí svíčkové",
+              "poznamka": "",
+              "cena": "249"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nazev": "Saláty, přílohy a dezerty",
+      "skupiny": [
+        {
+          "nazev": "Saláty",
+          "polozky": [
+            {
+              "gramaz": "",
+              "nazev": "Císařský zeleninový salát s olivami, krutony, parmazánem a grilovaným kuřecím prsíčkem (120 g)",
+              "poznamka": "",
+              "cena": "189"
+            },
+            {
+              "gramaz": "",
+              "nazev": "Míchaný zeleninový salát s kuřecí čínou (120 g) a česnekovým dresinkem",
+              "poznamka": "",
+              "cena": "189"
+            },
+            {
+              "gramaz": "",
+              "nazev": "Rajčatový salát s cibulkou",
+              "poznamka": "",
+              "cena": "59"
+            },
+            {
+              "gramaz": "",
+              "nazev": "Okurkový salát",
+              "poznamka": "",
+              "cena": "59"
+            }
+          ]
+        },
+        {
+          "nazev": "K salátům doporučujeme rozpečené bagety",
+          "polozky": [
+            {
+              "gramaz": "",
+              "nazev": "Česneková",
+              "poznamka": "",
+              "cena": "39"
+            },
+            {
+              "gramaz": "",
+              "nazev": "Bylinková",
+              "poznamka": "",
+              "cena": "39"
+            }
+          ]
+        },
+        {
+          "nazev": "Přílohy",
+          "polozky": [
+            {
+              "gramaz": "",
+              "nazev": "Vařené brambory s máslem",
+              "poznamka": "",
+              "cena": "39"
+            },
+            {
+              "gramaz": "",
+              "nazev": "Šťouchané brambory",
+              "poznamka": "",
+              "cena": "49"
+            },
+            {
+              "gramaz": "",
+              "nazev": "Opékané brambory",
+              "poznamka": "",
+              "cena": "49"
+            },
+            {
+              "gramaz": "",
+              "nazev": "Steakové hranolky",
+              "poznamka": "",
+              "cena": "49"
+            },
+            {
+              "gramaz": "",
+              "nazev": "Houskový knedlík",
+              "poznamka": "",
+              "cena": "39"
+            },
+            {
+              "gramaz": "",
+              "nazev": "Vařená rýže",
+              "poznamka": "",
+              "cena": "39"
+            },
+            {
+              "gramaz": "",
+              "nazev": "Rohlík, chléb",
+              "poznamka": "",
+              "cena": "9"
+            },
+            {
+              "gramaz": "",
+              "nazev": "Topinka ½",
+              "poznamka": "",
+              "cena": "9"
+            },
+            {
+              "gramaz": "",
+              "nazev": "Okurek",
+              "poznamka": "",
+              "cena": "19"
+            },
+            {
+              "gramaz": "",
+              "nazev": "Křen, hořčice",
+              "poznamka": "",
+              "cena": "19"
+            },
+            {
+              "gramaz": "",
+              "nazev": "Kečup",
+              "poznamka": "",
+              "cena": "19"
+            }
+          ]
+        },
+        {
+          "nazev": "Moučníky",
+          "polozky": [
+            {
+              "gramaz": "",
+              "nazev": "Horké lesní ovoce s vanilkovou zmrzlinou a domácí šlehačkou",
+              "poznamka": "",
+              "cena": "89"
+            },
+            {
+              "gramaz": "",
+              "nazev": "Marlenka – medový dort",
+              "poznamka": "",
+              "cena": "69"
+            },
+            {
+              "gramaz": "",
+              "nazev": "Dort dle denní nabídky s domácí šlehačkou",
+              "poznamka": "",
+              "cena": "69"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nazev": "K pivu a vínu",
+      "skupiny": [
+        {
+          "nazev": "Nabídka k pivu a vínu",
+          "polozky": [
+            {
+              "gramaz": "300 g",
+              "nazev": "Grilované debrecínské párečky, hořčice, křen",
+              "poznamka": "",
+              "cena": "130"
+            },
+            {
+              "gramaz": "150 g",
+              "nazev": "Hospodská grilovaná klobása, hořčice, křen",
+              "poznamka": "",
+              "cena": "79"
+            },
+            {
+              "gramaz": "100 g",
+              "nazev": "Smažené domácí chipsy",
+              "poznamka": "",
+              "cena": "65"
+            },
+            {
+              "gramaz": "100 g",
+              "nazev": "Smažené domácí chipsy česnekové",
+              "poznamka": "",
+              "cena": "69"
+            },
+            {
+              "gramaz": "100 g",
+              "nazev": "Nakládaný hermelín",
+              "poznamka": "",
+              "cena": "79"
+            },
+            {
+              "gramaz": "2 ks",
+              "nazev": "Utopenci",
+              "poznamka": "",
+              "cena": "79"
+            },
+            {
+              "gramaz": "150 g",
+              "nazev": "Tlačenka",
+              "poznamka": "",
+              "cena": "79"
+            }
+          ]
+        },
+        {
+          "nazev": "Doplňkový prodej",
+          "polozky": [
+            {
+              "gramaz": "50 g",
+              "nazev": "Mandle teplé",
+              "poznamka": "",
+              "cena": "65"
+            },
+            {
+              "gramaz": "100 g",
+              "nazev": "Brambůrky",
+              "poznamka": "",
+              "cena": "35"
+            },
+            {
+              "gramaz": "100 g",
+              "nazev": "Tyčinky",
+              "poznamka": "",
+              "cena": "35"
+            },
+            {
+              "gramaz": "100 g",
+              "nazev": "Arašídy",
+              "poznamka": "",
+              "cena": "35"
+            },
+            {
+              "gramaz": "1 ks",
+              "nazev": "Oplatek",
+              "poznamka": "",
+              "cena": "15"
+            },
+            {
+              "gramaz": "",
+              "nazev": "Žvýkačky (10 dražé)",
+              "poznamka": "",
+              "cena": "20"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nazev": "Pivo a nealko",
+      "skupiny": [
+        {
+          "nazev": "Pivo točené",
+          "polozky": [
+            {
+              "gramaz": "0,5 l",
+              "nazev": "Radegast Rázná 10°",
+              "poznamka": "z tanku",
+              "cena": "45"
+            },
+            {
+              "gramaz": "0,3 l",
+              "nazev": "Radegast Rázná 10°",
+              "poznamka": "z tanku",
+              "cena": "28"
+            },
+            {
+              "gramaz": "0,5 l",
+              "nazev": "Řezané",
+              "poznamka": "z tanku",
+              "cena": "45"
+            },
+            {
+              "gramaz": "0,3 l",
+              "nazev": "Řezané",
+              "poznamka": "z tanku",
+              "cena": "28"
+            },
+            {
+              "gramaz": "0,5 l",
+              "nazev": "Plzeň 12°",
+              "poznamka": "",
+              "cena": "61"
+            },
+            {
+              "gramaz": "0,3 l",
+              "nazev": "Plzeň 12°",
+              "poznamka": "",
+              "cena": "38"
+            },
+            {
+              "gramaz": "0,5 l",
+              "nazev": "Nealko Birell – světlé / pomelo-grep",
+              "poznamka": "",
+              "cena": "46"
+            },
+            {
+              "gramaz": "0,3 l",
+              "nazev": "Nealko Birell – světlé / pomelo-grep",
+              "poznamka": "",
+              "cena": "29"
+            }
+          ]
+        },
+        {
+          "nazev": "Pivo lahvové",
+          "polozky": [
+            {
+              "gramaz": "0,5 l",
+              "nazev": "Radegast Birell – nealkoholické pivo",
+              "poznamka": "",
+              "cena": "46"
+            },
+            {
+              "gramaz": "0,5 l",
+              "nazev": "Radegast",
+              "poznamka": "",
+              "cena": "45"
+            },
+            {
+              "gramaz": "0,5 l",
+              "nazev": "Plzeň",
+              "poznamka": "",
+              "cena": "61"
+            },
+            {
+              "gramaz": "0,33 l",
+              "nazev": "Frisco",
+              "poznamka": "",
+              "cena": "59"
+            },
+            {
+              "gramaz": "0,4 l",
+              "nazev": "Kingswood",
+              "poznamka": "",
+              "cena": "59"
+            }
+          ]
+        },
+        {
+          "nazev": "Nealkoholické nápoje",
+          "polozky": [
+            {
+              "gramaz": "0,25 l",
+              "nazev": "RC Cola",
+              "poznamka": "dle nabídky",
+              "cena": "46"
+            },
+            {
+              "gramaz": "0,25 l",
+              "nazev": "Tonik",
+              "poznamka": "dle nabídky",
+              "cena": "46"
+            },
+            {
+              "gramaz": "0,33 l",
+              "nazev": "Ledový čaj",
+              "poznamka": "dle nabídky",
+              "cena": "46"
+            },
+            {
+              "gramaz": "0,1 l",
+              "nazev": "Kofola čepovaná",
+              "poznamka": "",
+              "cena": "8"
+            },
+            {
+              "gramaz": "0,25 l",
+              "nazev": "Vinea",
+              "poznamka": "",
+              "cena": "46"
+            },
+            {
+              "gramaz": "0,2 l",
+              "nazev": "Juice v láhvi",
+              "poznamka": "dle nabídky",
+              "cena": "46"
+            },
+            {
+              "gramaz": "0,33 l",
+              "nazev": "Rajec",
+              "poznamka": "dle nabídky",
+              "cena": "43"
+            },
+            {
+              "gramaz": "0,25 l",
+              "nazev": "Red Bull",
+              "poznamka": "",
+              "cena": "60"
+            },
+            {
+              "gramaz": "0,33 l",
+              "nazev": "Zon",
+              "poznamka": "dle nabídky",
+              "cena": "28"
+            },
+            {
+              "gramaz": "1 l",
+              "nazev": "Džbán vody s citrónem",
+              "poznamka": "",
+              "cena": "39"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nazev": "Víno a destiláty",
+      "skupiny": [
+        {
+          "nazev": "Aperitivy",
+          "polozky": [
+            {
+              "gramaz": "1 dcl",
+              "nazev": "Vermut Bianco s citrónem",
+              "poznamka": "",
+              "cena": "55"
+            },
+            {
+              "gramaz": "1 dcl",
+              "nazev": "Vermut Rosso s citrónem",
+              "poznamka": "",
+              "cena": "55"
+            },
+            {
+              "gramaz": "1 dcl",
+              "nazev": "Vermut Dry s olivou",
+              "poznamka": "",
+              "cena": "55"
+            },
+            {
+              "gramaz": "0,5 dcl",
+              "nazev": "Campari s pomerančem",
+              "poznamka": "",
+              "cena": "55"
+            },
+            {
+              "gramaz": "1 dcl",
+              "nazev": "Crodino – nealkoholické",
+              "poznamka": "",
+              "cena": "55"
+            },
+            {
+              "gramaz": "0,5 dcl",
+              "nazev": "Portské",
+              "poznamka": "dle nabídky",
+              "cena": "55"
+            },
+            {
+              "gramaz": "1 dcl",
+              "nazev": "Prosecco",
+              "poznamka": "",
+              "cena": "55"
+            }
+          ]
+        },
+        {
+          "nazev": "Sekty",
+          "polozky": [
+            {
+              "gramaz": "0,75 l",
+              "nazev": "Bohemia Sekt Demi sec",
+              "poznamka": "",
+              "cena": "270"
+            },
+            {
+              "gramaz": "0,75 l",
+              "nazev": "Bohemia Sekt Brut",
+              "poznamka": "",
+              "cena": "270"
+            },
+            {
+              "gramaz": "0,75 l",
+              "nazev": "Bohemia Sekt nealko",
+              "poznamka": "",
+              "cena": "270"
+            },
+            {
+              "gramaz": "0,75 l",
+              "nazev": "Prosecco",
+              "poznamka": "dle nabídky",
+              "cena": "270"
+            }
+          ]
+        },
+        {
+          "nazev": "Vína",
+          "polozky": [
+            {
+              "gramaz": "0,1 l",
+              "nazev": "Rozlévané víno – bílé, červené, růžové",
+              "poznamka": "dle nabídky",
+              "cena": "30"
+            },
+            {
+              "gramaz": "",
+              "nazev": "Jakostní vína",
+              "poznamka": "dle nabídky",
+              "cena": "180"
+            },
+            {
+              "gramaz": "",
+              "nazev": "Archivní a zahraniční vína",
+              "poznamka": "dle nabídky",
+              "cena": "250,- až 350"
+            }
+          ]
+        },
+        {
+          "nazev": "Destiláty a likéry",
+          "polozky": [
+            {
+              "gramaz": "4 cl",
+              "nazev": "Prostějovská Režná",
+              "poznamka": "",
+              "cena": "20"
+            },
+            {
+              "gramaz": "4 cl",
+              "nazev": "Vaječný likér",
+              "poznamka": "",
+              "cena": "20"
+            },
+            {
+              "gramaz": "4 cl",
+              "nazev": "Fernet, Fernet Citrus",
+              "poznamka": "",
+              "cena": "44"
+            },
+            {
+              "gramaz": "4 cl",
+              "nazev": "Stará Myslivecká",
+              "poznamka": "",
+              "cena": "44"
+            },
+            {
+              "gramaz": "4 cl",
+              "nazev": "Tuzemák",
+              "poznamka": "",
+              "cena": "44"
+            },
+            {
+              "gramaz": "4 cl",
+              "nazev": "Slovácká Borovička",
+              "poznamka": "",
+              "cena": "44"
+            },
+            {
+              "gramaz": "4 cl",
+              "nazev": "Vodka",
+              "poznamka": "dle nabídky",
+              "cena": "44"
+            },
+            {
+              "gramaz": "4 cl",
+              "nazev": "Becherovka",
+              "poznamka": "",
+              "cena": "44"
+            },
+            {
+              "gramaz": "4 cl",
+              "nazev": "Griotte",
+              "poznamka": "",
+              "cena": "44"
+            },
+            {
+              "gramaz": "4 cl",
+              "nazev": "Slivovice",
+              "poznamka": "",
+              "cena": "44"
+            },
+            {
+              "gramaz": "4 cl",
+              "nazev": "Hruškovice",
+              "poznamka": "",
+              "cena": "44"
+            },
+            {
+              "gramaz": "4 cl",
+              "nazev": "Gin Beefeater",
+              "poznamka": "",
+              "cena": "67"
+            },
+            {
+              "gramaz": "4 cl",
+              "nazev": "Tequila",
+              "poznamka": "dle nabídky",
+              "cena": "67"
+            },
+            {
+              "gramaz": "4 cl",
+              "nazev": "Vodka zahraniční",
+              "poznamka": "dle nabídky",
+              "cena": "67"
+            },
+            {
+              "gramaz": "4 cl",
+              "nazev": "Whisky",
+              "poznamka": "dle nabídky",
+              "cena": "67"
+            },
+            {
+              "gramaz": "4 cl",
+              "nazev": "Rum",
+              "poznamka": "dle nabídky",
+              "cena": "67"
+            },
+            {
+              "gramaz": "4 cl",
+              "nazev": "Malibu",
+              "poznamka": "",
+              "cena": "67"
+            },
+            {
+              "gramaz": "4 cl",
+              "nazev": "Jägermeister",
+              "poznamka": "",
+              "cena": "67"
+            },
+            {
+              "gramaz": "4 cl",
+              "nazev": "Baileys",
+              "poznamka": "",
+              "cena": "67"
+            },
+            {
+              "gramaz": "4 cl",
+              "nazev": "Irská whisky",
+              "poznamka": "dle nabídky",
+              "cena": "67"
+            },
+            {
+              "gramaz": "4 cl",
+              "nazev": "Bourbon",
+              "poznamka": "dle nabídky",
+              "cena": "67"
+            },
+            {
+              "gramaz": "4 cl",
+              "nazev": "Chivas Regal",
+              "poznamka": "",
+              "cena": "120"
+            },
+            {
+              "gramaz": "4 cl",
+              "nazev": "Jack Daniel’s",
+              "poznamka": "",
+              "cena": "120"
+            },
+            {
+              "gramaz": "4 cl",
+              "nazev": "Cognac",
+              "poznamka": "dle nabídky",
+              "cena": "120"
+            },
+            {
+              "gramaz": "4 cl",
+              "nazev": "Zahraniční rum",
+              "poznamka": "dle nabídky",
+              "cena": "120"
+            },
+            {
+              "gramaz": "",
+              "nazev": "Aperol Spritz",
+              "poznamka": "",
+              "cena": "89"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nazev": "Káva a teplé nápoje",
+      "skupiny": [
+        {
+          "nazev": "Studená káva",
+          "polozky": [
+            {
+              "gramaz": "",
+              "nazev": "Ledová káva se zmrzlinou a šlehačkou",
+              "poznamka": "",
+              "cena": "89"
+            },
+            {
+              "gramaz": "",
+              "nazev": "Frappé",
+              "poznamka": "",
+              "cena": "79"
+            }
+          ]
+        },
+        {
+          "nazev": "Teplé nápoje",
+          "polozky": [
+            {
+              "gramaz": "7 g",
+              "nazev": "Espresso",
+              "poznamka": "",
+              "cena": "45"
+            },
+            {
+              "gramaz": "7 g",
+              "nazev": "Káva turecká",
+              "poznamka": "",
+              "cena": "45"
+            },
+            {
+              "gramaz": "7 g",
+              "nazev": "Káva vídeňská",
+              "poznamka": "",
+              "cena": "57"
+            },
+            {
+              "gramaz": "7 g",
+              "nazev": "Káva alžírská",
+              "poznamka": "",
+              "cena": "65"
+            },
+            {
+              "gramaz": "7 g",
+              "nazev": "Cappuccino",
+              "poznamka": "",
+              "cena": "57"
+            },
+            {
+              "gramaz": "7 g",
+              "nazev": "Caffè Latte",
+              "poznamka": "",
+              "cena": "57"
+            },
+            {
+              "gramaz": "",
+              "nazev": "Nealkoholický grog",
+              "poznamka": "jablečný, brusinkový",
+              "cena": "45"
+            },
+            {
+              "gramaz": "",
+              "nazev": "Čaj s citrónem",
+              "poznamka": "dle nabídky",
+              "cena": "35"
+            },
+            {
+              "gramaz": "",
+              "nazev": "Horká čokoláda se šlehačkou",
+              "poznamka": "bílá nebo hnědá",
+              "cena": "59"
+            },
+            {
+              "gramaz": "2 dcl",
+              "nazev": "Svařené víno",
+              "poznamka": "",
+              "cena": "64"
+            },
+            {
+              "gramaz": "",
+              "nazev": "Grog s citrónem",
+              "poznamka": "",
+              "cena": "44"
+            },
+            {
+              "gramaz": "",
+              "nazev": "Smetana do kávy",
+              "poznamka": "",
+              "cena": "5"
+            },
+            {
+              "gramaz": "",
+              "nazev": "Med porcovaný",
+              "poznamka": "",
+              "cena": "7"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

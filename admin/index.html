@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Administrace · U Dvou slunečnic</title>
+  <link rel="icon" href="../img/logo.jpg">
+</head>
+<body>
+  <script>window.CMS_MANUAL_INIT = true;</script>
+  <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+  <script>
+    /* Přihlášení běží přes vlastní funkci na této adrese (functions/api/auth.js) */
+    CMS.init({ config: { backend: { base_url: location.origin, auth_endpoint: 'api/auth' } } });
+  </script>
+</body>
+</html>

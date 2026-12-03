@@ -1,0 +1,145 @@
+{
+  "tyden": "30. 11. – 6. 12.",
+  "dny": [
+    {
+      "den": "Pondělí",
+      "datum": "30. 11.",
+      "polevka": "Maďarská zelná",
+      "jidla": [
+        {
+          "nazev": "Kuřecí křidélka v bylinkové krustě, zelný salát s koprem, italská ciabatta",
+          "cena": 145
+        },
+        {
+          "nazev": "Vepřová pečínka, smetanová játrová omáčka, rýže / knedlík / těstovina",
+          "cena": 145
+        },
+        {
+          "nazev": "Medailonky „dvou barev“ (kuřecí, vepřové) na špekových fazolkách, vařený brambor",
+          "cena": 145
+        },
+        {
+          "nazev": "Česnekové řízečky z vepřové panenky, šťouchaný brambor, okurek",
+          "cena": 169
+        },
+        {
+          "nazev": "Filátko z candáta s olivovou krustou, vařený brambor",
+          "cena": 189
+        }
+      ]
+    },
+    {
+      "den": "Úterý",
+      "datum": "1. 12.",
+      "polevka": "Křenový krém s krutony",
+      "jidla": [
+        {
+          "nazev": "Zvěřinové výpečky, červené zelí, houskový knedlík",
+          "cena": 145
+        },
+        {
+          "nazev": "Masová směs po maďarsku v domácím bramboráku",
+          "cena": 145
+        },
+        {
+          "nazev": "Vepřová flákota s koňakovo-pepřovou omáčkou, americké brambory",
+          "cena": 145
+        },
+        {
+          "nazev": "Česnekové řízečky z vepřové panenky, šťouchaný brambor, okurek",
+          "cena": 169
+        },
+        {
+          "nazev": "Steak z tuňáka s červenou cibulkou a vejcem, vařený brambor",
+          "cena": 189
+        }
+      ]
+    },
+    {
+      "den": "Středa",
+      "datum": "2. 12.",
+      "polevka": "Bramboračka",
+      "jidla": [
+        {
+          "nazev": "Kuřecí prsíčko po lošticku (vysočina, tvarůžek), restované halušky",
+          "cena": 145
+        },
+        {
+          "nazev": "Vepřová líčka na bylinkách a červeném víně, šťouchaný brambor",
+          "cena": 145
+        },
+        {
+          "nazev": "Segedínský guláš, houskový knedlík / pečivo",
+          "cena": 145
+        },
+        {
+          "nazev": "Svíčková na smetaně, houskový knedlík",
+          "cena": 169
+        },
+        {
+          "nazev": "Hovězí hamburger se slaninou, cheddarem a sázeným vejcem, steakové hranolky",
+          "cena": 189
+        }
+      ]
+    },
+    {
+      "den": "Čtvrtek",
+      "datum": "3. 12.",
+      "polevka": "Rajská s těstovinou",
+      "jidla": [
+        {
+          "nazev": "Sázené a vařené vejce, listový špenát se smetanou, bramboráčky",
+          "cena": 145
+        },
+        {
+          "nazev": "Smažený sýrový špíz, vařený brambor, tatarka",
+          "cena": 145
+        },
+        {
+          "nazev": "Hovězí španělský ptáček, dušená rýže",
+          "cena": 169
+        },
+        {
+          "nazev": "Steak z vepřové panenky 4 chutí (med, sýr, žampiony, provensál), vařený brambor",
+          "cena": 169
+        },
+        {
+          "nazev": "Hovězí hamburger se slaninou, cheddarem a sázeným vejcem, steakové hranolky",
+          "cena": 189
+        }
+      ]
+    },
+    {
+      "den": "Pátek",
+      "datum": "4. 12.",
+      "polevka": "Slepičí vývar s nudlemi a zeleninou",
+      "jidla": [
+        {
+          "nazev": "Pečená jitrnička, dušené kysané zelí, vařený brambor",
+          "cena": 145
+        },
+        {
+          "nazev": "Tacos s kuřecími stripsy a grilovanou zeleninou, koktejlový dresink",
+          "cena": 145
+        },
+        {
+          "nazev": "Vykoštěné králičí hřbety se smetanovou omáčkou, houskový knedlík / halušky",
+          "cena": 145
+        },
+        {
+          "nazev": "Steak z vepřové panenky 4 chutí (med, sýr, žampiony, provensál), vařený brambor",
+          "cena": 169
+        },
+        {
+          "nazev": "Hovězí hamburger se slaninou, cheddarem a sázeným vejcem, steakové hranolky",
+          "cena": 189
+        }
+      ]
+    }
+  ],
+  "vikend": {
+    "datum": "5.–6. 12.",
+    "popis": "Dvě speciality kuchaře na sobotu a neděli. Nabídku zveřejňujeme v sobotu ráno.",
+    "jidla": []
+  }
+}

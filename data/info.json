@@ -1,0 +1,49 @@
+{
+  "oznameni": "",
+  "otevirame": "10:30",
+  "zavirame_ne_ct": "23:00",
+  "zavirame_pa_so": "24:00",
+  "oteviraci_doba": [
+    {
+      "dny": "Neděle–čtvrtek",
+      "cas": "10:30–23:00"
+    },
+    {
+      "dny": "Pátek–sobota",
+      "cas": "10:30–24:00"
+    },
+    {
+      "dny": "Salonky",
+      "cas": "do 24:00"
+    }
+  ],
+  "kdy_varime": [
+    {
+      "dny": "Pondělí",
+      "cas": "do 15:00"
+    },
+    {
+      "dny": "Úterý–čtvrtek",
+      "cas": "do 21:00"
+    },
+    {
+      "dny": "Pátek–sobota",
+      "cas": "do 22:00"
+    },
+    {
+      "dny": "Neděle",
+      "cas": "do 20:00"
+    }
+  ],
+  "kdy_varime_poznamka": "Potom nabízíme studenou kuchyni.",
+  "menu_s_sebou": "Objednávky a rezervace denního menu doporučujeme telefonicky mezi **8:30 a 10:30**.\n\nJídla do menu boxů i do vlastních nosičů vydáváme v restauraci.",
+  "rezervace": "Rezervace přijímáme telefonicky mimo dobu obědů, tedy ne mezi **11:00 a 13:30**.",
+  "telefon": "737 234 357",
+  "stravenky": [
+    "Sodexo",
+    "Ticket Restaurant",
+    "Chèque Déjeuner",
+    "eStravenka",
+    "naše vlastní stravenky"
+  ]
+}

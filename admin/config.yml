@@ -1,0 +1,160 @@
+# Administrace webu U Dvou slunečnic (Decap CMS)
+# Úpravy se ukládají do GitHubu a Cloudflare Pages web za minutku znovu zveřejní.
+locale: cs
+
+backend:
+  name: github
+  repo: sustekweby/u-dvou-slunecnic-test   # ← účet/repozitář na GitHubu; při přejmenování změňte i tady
+  branch: main
+  commit_messages:
+    update: "Úprava: {{slug}}"
+    uploadMedia: "Nahrání fotky {{path}}"
+    deleteMedia: "Smazání fotky {{path}}"
+
+media_folder: img/uploads
+public_folder: img/uploads
+
+collections:
+  - name: obsah
+    label: Obsah webu
+    editor:
+      preview: false
+    files:
+
+      - name: menu
+        label: Týdenní menu
+        file: data/menu.json
+        fields:
+          - { name: tyden, label: "Týden (např. 30. 11. – 6. 12.)", widget: string, required: false }
+          - name: dny
+            label: Dny
+            label_singular: den
+            widget: list
+            collapsed: true
+            summary: "{{fields.den}} {{fields.datum}}"
+            fields:
+              - name: den
+                label: Den
+                widget: select
+                options: [Pondělí, Úterý, Středa, Čtvrtek, Pátek]
+              - { name: datum, label: "Datum (např. 30. 11.)", widget: string }
+              - { name: polevka, label: Polévka, widget: string, required: false }
+              - name: jidla
+                label: Jídla
+                label_singular: jídlo
+                widget: list
+                summary: "{{fields.nazev}} – {{fields.cena}} Kč"
+                fields:
+                  - { name: nazev, label: "Název jídla a popis", widget: string }
+                  - { name: cena, label: "Cena (Kč)", widget: number, value_type: int, required: false }
+          - name: vikend
+            label: Víkendová nabídka
+            widget: object
+            collapsed: false
+            fields:
+              - { name: datum, label: "Datum (např. 5.–6. 12.)", widget: string }
+              - { name: popis, label: "Krátký text pod nadpisem", widget: text, required: false }
+              - name: jidla
+                label: Jídla
+                label_singular: jídlo
+                widget: list
+                required: false
+                summary: "{{fields.nazev}} – {{fields.cena}} Kč"
+                fields:
+                  - { name: nazev, label: "Název jídla a popis", widget: string }
+                  - { name: cena, label: "Cena (Kč)", widget: number, value_type: int, required: false }
+
+      - name: info
+        label: Důležité informace a otevírací doba
+        file: data/info.json
+        fields:
+          - { name: oznameni, label: "Oznámení nahoře na webu (např. Na Štědrý den máme zavřeno). Prázdné = nic se nezobrazí.", widget: text, required: false }
+          - { name: otevirame, label: "Otevíráme v (pro zelenou tečku „Právě otevřeno“)", widget: string, hint: "Formát 10:30" }
+          - { name: zavirame_ne_ct, label: "Zavíráme neděle–čtvrtek", widget: string, hint: "Formát 23:00" }
+          - { name: zavirame_pa_so, label: "Zavíráme pátek–sobota", widget: string, hint: "Formát 24:00" }
+          - name: oteviraci_doba
+            label: Otevírací doba (jak se vypíše na webu)
+            label_singular: řádek
+            widget: list
+            summary: "{{fields.dny}}: {{fields.cas}}"
+            fields:
+              - { name: dny, label: Dny, widget: string }
+              - { name: cas, label: Čas, widget: string }
+          - name: kdy_varime
+            label: Kdy vaříme
+            label_singular: řádek
+            widget: list
+            summary: "{{fields.dny}}: {{fields.cas}}"
+            fields:
+              - { name: dny, label: Dny, widget: string }
+              - { name: cas, label: Čas, widget: string }
+          - { name: kdy_varime_poznamka, label: "Poznámka pod „Kdy vaříme“", widget: string, required: false }
+          - { name: menu_s_sebou, label: "Denní menu s sebou", widget: text, hint: "Tučně: **text**. Nový odstavec: prázdný řádek." }
+          - { name: rezervace, label: "Rezervace stolů a salonků", widget: text, hint: "Tučně: **text**" }
+          - { name: telefon, label: "Telefon na rezervace", widget: string }
+          - { name: stravenky, label: "Stravenky, které přijímáme", widget: list, field: { name: nazev, label: Název, widget: string } }
+
+      - name: galerie
+        label: Fotogalerie
+        file: data/galerie.json
+        fields:
+          - name: fotky
+            label: Fotky
+            label_singular: fotku
+            widget: list
+            collapsed: true
+            summary: "{{fields.kategorie}} · {{fields.popis}}"
+            hint: "Nová fotka se přidá dolů. Pořadí změníte přetažením za šipky vlevo."
+            fields:
+              - { name: obrazek, label: Fotka, widget: image, choose_url: false }
+              - { name: popis, label: "Krátký popis (co je na fotce)", widget: string, required: false }
+              - name: kategorie
+                label: Kategorie
+                widget: select
+                default: jidlo
+                options:
+                  - { label: "Pivnice a restaurace", value: restaurace }
+                  - { label: "Salonky", value: salonky }
+                  - { label: "Jídlo", value: jidlo }
+                  - { label: "Venku", value: venku }
+              - name: tvar
+                label: Velikost v galerii
+                widget: select
+                default: normalni
+                options:
+                  - { label: "Normální", value: normalni }
+                  - { label: "Široká", value: siroka }
+                  - { label: "Vysoká (fotka na výšku)", value: vysoka }
+                  - { label: "Velká", value: velka }
+
+      - name: listek
+        label: Jídelní a nápojový lístek
+        file: data/listek.json
+        fields:
+          - name: zalozky
+            label: Záložky lístku
+            label_singular: záložku
+            widget: list
+            collapsed: true
+            summary: "{{fields.nazev}}"
+            fields:
+              - { name: nazev, label: "Název záložky", widget: string }
+              - name: skupiny
+                label: Skupiny
+                label_singular: skupinu
+                widget: list
+                collapsed: true
+                summary: "{{fields.nazev}}"
+                fields:
+                  - { name: nazev, label: "Název skupiny (např. Polévky)", widget: string }
+                  - name: polozky
+                    label: Položky
+                    label_singular: položku
+                    widget: list
+                    collapsed: true
+                    summary: "{{fields.nazev}} – {{fields.cena}}"
+                    fields:
+                      - { name: gramaz, label: "Gramáž / objem", widget: string, required: false }
+                      - { name: nazev, label: Název, widget: string }
+                      - { name: poznamka, label: "Poznámka (v závorce)", widget: string, required: false }
+                      - { name: cena, label: "Cena (Kč)", widget: string, required: false }
