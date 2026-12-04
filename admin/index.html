@@ -5,14 +5,42 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
   <title>Administrace · U Dvou slunečnic</title>
-  <link rel="icon" href="../img/logo.jpg">
+  <link rel="icon" href="/img/logo.jpg">
+  <style>
+    /* Barvy restaurace: tmavě zelená a slunečnicová zlatá.
+       Styly se jen „přilepí“ na části administrace. Když se něco v systému změní, administrace funguje dál, jen bez těchto barev. */
+    :root { --forest: #1B5039; --forest-deep: #133B2A; --gold: #E3B23C; --gold-soft: #F1D58A; --cream: #F3EFE4; }
+
+    /* Přihlašovací stránka */
+    [class*="LoginPage"] { background: var(--forest-deep) radial-gradient(circle at 50% 30%, #215C43 0%, var(--forest-deep) 70%) !important; }
+    [class*="LoginPage"] img { width: 140px !important; height: 140px !important; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 3px var(--gold), 0 14px 30px rgba(0,0,0,.45); }
+    [class*="LoginPage"] button { background: var(--gold) !important; color: var(--forest-deep) !important; font-weight: 800 !important; border-radius: 6px !important; box-shadow: 0 6px 18px rgba(0,0,0,.3) !important; }
+    [class*="LoginPage"] button:hover { background: var(--gold-soft) !important; }
+
+    /* Horní lišta */
+    [class*="AppHeader"], [class*="AppHeaderContainer"] { background: var(--forest) !important; }
+    [class*="AppHeader"] a, [class*="AppHeader"] button, [class*="AppHeader"] span { color: #fff !important; }
+    [class*="AppHeaderQuickNewButton"], [class*="AppHeader"] [class*="Dropdown"] button { background: var(--gold) !important; color: var(--forest-deep) !important; }
+
+    /* Pozadí a hlavní tlačítka */
+    body { background: var(--cream); }
+    [class*="PublishButton"], [class*="SaveButton"] { background: var(--forest) !important; color: #fff !important; }
+  </style>
 </head>
 <body>
   <script>window.CMS_MANUAL_INIT = true;</script>
   <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
   <script>
-    /* Přihlášení běží přes vlastní funkci na této adrese (functions/api/auth.js) */
-    CMS.init({ config: { backend: { base_url: location.origin, auth_endpoint: 'api/auth' } } });
+    /* Přihlášení běží přes vlastní funkci na této adrese (functions/api/auth.js).
+       Logo a odkaz na web se nastaví podle adresy, na které administrace běží, takže po přepnutí domény není nic potřeba měnit. */
+    CMS.init({
+      config: {
+        backend: { base_url: location.origin, auth_endpoint: 'api/auth' },
+        logo_url: location.origin + '/img/logo.jpg',
+        site_url: location.origin,
+        display_url: location.origin
+      }
+    });
   </script>
 </body>
 </html>
