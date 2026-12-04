@@ -140,6 +140,11 @@
   "vikend": {
     "datum": "5.–6. 12.",
     "popis": "Dvě speciality kuchaře na sobotu a neděli. Nabídku zveřejňujeme v sobotu ráno.",
-    "jidla": []
+    "jidla": [
+      {
+        "nazev": "hamburger 200g",
+        "cena": 349
+      }
+    ]
   }
 }
