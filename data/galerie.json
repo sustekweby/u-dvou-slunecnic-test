@@ -323,6 +323,12 @@
       "popis": "Jednohubky na raut",
       "kategorie": "jidlo",
       "tvar": "normalni"
+    },
+    {
+      "kategorie": "jidlo",
+      "tvar": "normalni",
+      "obrazek": "img/uploads/dscn0317.jpg",
+      "popis": "martinek"
     }
   ]
 }
