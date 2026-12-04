@@ -194,6 +194,7 @@ html{background:linear-gradient(180deg,var(--forest) 0 50%,var(--forest-deep) 50
 .menu-card{position:relative;background:var(--cream);outline:1px solid rgba(227,178,60,.6);outline-offset:-9px;box-shadow:0 0 0 7px #fff,0 0 0 8px var(--line),0 22px 40px -26px rgba(20,40,30,.55);padding-top:44px!important;margin-top:18px}
 .card-tag{position:absolute;top:-14px;left:24px;font-family:var(--body);font-weight:800;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;background:var(--forest);color:var(--chalk);padding:7px 28px 7px 14px;clip-path:polygon(0 0,100% 0,calc(100% - 10px) 50%,100% 100%,0 100%)}
 .card-tag.wk{background:var(--gold);color:var(--forest)}
+.dish .n.star{background:var(--forest);color:var(--gold-soft);font-size:15px;box-shadow:0 0 0 3px var(--cream),0 0 0 4px rgba(227,178,60,.8)}
 .dish .p{font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
 .weekend-pics{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
 .cloche{margin-top:20px;background:var(--forest);color:var(--chalk);border-radius:4px;padding:22px 20px 20px;display:flex;align-items:center;gap:22px;position:relative;overflow:hidden;outline:1px solid rgba(227,178,60,.55);outline-offset:-6px}
@@ -935,7 +936,7 @@ function show(i){
   const items=(m.jidla||[]).filter(j=>j&&j.nazev);
   card.innerHTML=`<span class="card-tag${m.weekend?' wk':''}">${m.weekend?'Sobota a neděle':'Polední menu'}</span><div class="day"><h3>${m.weekend?'Víkendová nabídka':esc(m.den)+' '+esc(m.datum)}</h3><span class="soup">${m.weekend?esc(m.datum):(m.polevka?'Polévka: '+esc(m.polevka):'')}</span></div>`+
     (m.weekend&&m.popis?`<p class="note" style="margin:10px 0 4px">${esc(m.popis)}</p>`:'')+
-    (items.length?items.map((it,k)=>`<div class="dish"><span class="n">${k+1}</span><span class="t">${esc(it.nazev)}</span><span class="p">${it.cena?esc(it.cena)+' Kč':''}</span></div>`).join(''):`<p class="note" style="margin:14px 0">${m.weekend?'Víkendovou nabídku zveřejníme v sobotu ráno.':'Menu pro tento den připravujeme.'}</p>`)+
+    (items.length?items.map((it,k)=>`<div class="dish"><span class="n${m.weekend?' star':''}">${m.weekend?'★':k+1}</span><span class="t">${esc(it.nazev)}</span><span class="p">${it.cena?esc(it.cena)+' Kč':''}</span></div>`).join(''):`<p class="note" style="margin:14px 0">${m.weekend?'Víkendovou nabídku zveřejníme v sobotu ráno.':'Menu pro tento den připravujeme.'}</p>`)+
     (m.weekend?CLOCHE:'');
 }
 function renderMenu(M){
