@@ -144,6 +144,10 @@
       {
         "nazev": "hamburger 200g",
         "cena": 349
+      },
+      {
+        "nazev": "Lasagne",
+        "cena": 230
       }
     ]
   }
