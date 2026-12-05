@@ -1,325 +1,325 @@
 {
   "fotky": [
     {
-      "obrazek": "img/budova.jpg",
+      "obrazek": "/img/budova.jpg",
       "popis": "Budova restaurace U Dvou slunečnic na Sokolské ulici",
       "kategorie": "venku",
       "tvar": "velka"
     },
     {
-      "obrazek": "img/gril.jpg",
+      "obrazek": "/img/gril.jpg",
       "popis": "Krb a gril na dřevěné uhlí",
       "kategorie": "restaurace",
       "tvar": "vysoka"
     },
     {
-      "obrazek": "img/restaurace-krb.jpg",
+      "obrazek": "/img/restaurace-krb.jpg",
       "popis": "Restaurace s krbem",
       "kategorie": "restaurace",
       "tvar": "siroka"
     },
     {
-      "obrazek": "img/restaurace.jpg",
+      "obrazek": "/img/restaurace.jpg",
       "popis": "Jídelna restaurace",
       "kategorie": "restaurace",
       "tvar": "normalni"
     },
     {
-      "obrazek": "img/s50-obrad-hq.jpg",
+      "obrazek": "/img/s50-obrad-hq.jpg",
       "popis": "Svatební obřad v salonku",
       "kategorie": "salonky",
       "tvar": "siroka"
     },
     {
-      "obrazek": "img/pivnice-tanky.jpg",
+      "obrazek": "/img/pivnice-tanky.jpg",
       "popis": "Pivnice s tanky",
       "kategorie": "restaurace",
       "tvar": "normalni"
     },
     {
-      "obrazek": "img/sportbar.jpg",
+      "obrazek": "/img/sportbar.jpg",
       "popis": "Pivnice se šálami",
       "kategorie": "restaurace",
       "tvar": "siroka"
     },
     {
-      "obrazek": "img/bar.jpg",
+      "obrazek": "/img/bar.jpg",
       "popis": "Bar",
       "kategorie": "restaurace",
       "tvar": "normalni"
     },
     {
-      "obrazek": "img/interier.jpg",
+      "obrazek": "/img/interier.jpg",
       "popis": "Restaurace s krbem a slunečnicemi",
       "kategorie": "restaurace",
       "tvar": "normalni"
     },
     {
-      "obrazek": "img/krb-gril.jpg",
+      "obrazek": "/img/krb-gril.jpg",
       "popis": "Krb s grilem",
       "kategorie": "restaurace",
       "tvar": "vysoka"
     },
     {
-      "obrazek": "img/restaurace-stul.jpg",
+      "obrazek": "/img/restaurace-stul.jpg",
       "popis": "Prostřený stůl v restauraci",
       "kategorie": "restaurace",
       "tvar": "normalni"
     },
     {
-      "obrazek": "img/pivnice-saly.jpg",
+      "obrazek": "/img/pivnice-saly.jpg",
       "popis": "Pivnice se šálami",
       "kategorie": "restaurace",
       "tvar": "siroka"
     },
     {
-      "obrazek": "img/pivnice-tanky2.jpg",
+      "obrazek": "/img/pivnice-tanky2.jpg",
       "popis": "Pivní tanky za sklem",
       "kategorie": "restaurace",
       "tvar": "normalni"
     },
     {
-      "obrazek": "img/pivnice-bar.jpg",
+      "obrazek": "/img/pivnice-bar.jpg",
       "popis": "Bar v pivnici",
       "kategorie": "restaurace",
       "tvar": "vysoka"
     },
     {
-      "obrazek": "img/pivnice-saly2.jpg",
+      "obrazek": "/img/pivnice-saly2.jpg",
       "popis": "Posezení v pivnici",
       "kategorie": "restaurace",
       "tvar": "vysoka"
     },
     {
-      "obrazek": "img/restaurace-bar.jpg",
+      "obrazek": "/img/restaurace-bar.jpg",
       "popis": "Bar v restauraci",
       "kategorie": "restaurace",
       "tvar": "vysoka"
     },
     {
-      "obrazek": "img/restaurace-bar2.jpg",
+      "obrazek": "/img/restaurace-bar2.jpg",
       "popis": "Restaurace s barem",
       "kategorie": "restaurace",
       "tvar": "vysoka"
     },
     {
-      "obrazek": "img/zahradka-pergola.jpg",
+      "obrazek": "/img/zahradka-pergola.jpg",
       "popis": "Pergola na zahrádce",
       "kategorie": "venku",
       "tvar": "vysoka"
     },
     {
-      "obrazek": "img/s70-svatba.jpg",
+      "obrazek": "/img/s70-svatba.jpg",
       "popis": "Svatební tabule ve velkém sále",
       "kategorie": "salonky",
       "tvar": "siroka"
     },
     {
-      "obrazek": "img/restaurace-tramy.jpg",
+      "obrazek": "/img/restaurace-tramy.jpg",
       "popis": "Restaurace s dřevěnými trámy",
       "kategorie": "restaurace",
       "tvar": "normalni"
     },
     {
-      "obrazek": "img/s50-hostina.jpg",
+      "obrazek": "/img/s50-hostina.jpg",
       "popis": "Hostina v salonku",
       "kategorie": "salonky",
       "tvar": "normalni"
     },
     {
-      "obrazek": "img/raut-sal.jpg",
+      "obrazek": "/img/raut-sal.jpg",
       "popis": "Raut v salonku",
       "kategorie": "jidlo",
       "tvar": "siroka"
     },
     {
-      "obrazek": "img/terasa.jpg",
+      "obrazek": "/img/terasa.jpg",
       "popis": "Terasa",
       "kategorie": "venku",
       "tvar": "normalni"
     },
     {
-      "obrazek": "img/s30.jpg",
+      "obrazek": "/img/s30.jpg",
       "popis": "Malý salonek",
       "kategorie": "salonky",
       "tvar": "normalni"
     },
     {
-      "obrazek": "img/s30-cervena.jpg",
+      "obrazek": "/img/s30-cervena.jpg",
       "popis": "Slavnostně prostřený salonek",
       "kategorie": "salonky",
       "tvar": "normalni"
     },
     {
-      "obrazek": "img/s30-bila.jpg",
+      "obrazek": "/img/s30-bila.jpg",
       "popis": "Salonek s bílým prostřením",
       "kategorie": "salonky",
       "tvar": "normalni"
     },
     {
-      "obrazek": "img/sal-bily.jpg",
+      "obrazek": "/img/sal-bily.jpg",
       "popis": "Velký sál s bílými potahy",
       "kategorie": "salonky",
       "tvar": "siroka"
     },
     {
-      "obrazek": "img/s50-zelena.jpg",
+      "obrazek": "/img/s50-zelena.jpg",
       "popis": "Střední salonek se zelenou šerpou",
       "kategorie": "salonky",
       "tvar": "normalni"
     },
     {
-      "obrazek": "img/s50-zelena2.jpg",
+      "obrazek": "/img/s50-zelena2.jpg",
       "popis": "Střední salonek prostřený na oslavu",
       "kategorie": "salonky",
       "tvar": "normalni"
     },
     {
-      "obrazek": "img/sal-tabule.jpg",
+      "obrazek": "/img/sal-tabule.jpg",
       "popis": "Dlouhé tabule ve velkém sále",
       "kategorie": "salonky",
       "tvar": "vysoka"
     },
     {
-      "obrazek": "img/sal-detail.jpg",
+      "obrazek": "/img/sal-detail.jpg",
       "popis": "Detail slavnostní tabule",
       "kategorie": "salonky",
       "tvar": "vysoka"
     },
     {
-      "obrazek": "img/sal-cerveny.jpg",
+      "obrazek": "/img/sal-cerveny.jpg",
       "popis": "Velký sál s červenými ubrusy",
       "kategorie": "salonky",
       "tvar": "normalni"
     },
     {
-      "obrazek": "img/sal-ruzovy.jpg",
+      "obrazek": "/img/sal-ruzovy.jpg",
       "popis": "Velký sál s růžovými šerpami",
       "kategorie": "salonky",
       "tvar": "normalni"
     },
     {
-      "obrazek": "img/sal-svatba.jpg",
+      "obrazek": "/img/sal-svatba.jpg",
       "popis": "Svatební tabule",
       "kategorie": "salonky",
       "tvar": "normalni"
     },
     {
-      "obrazek": "img/sal-tabule2.jpg",
+      "obrazek": "/img/sal-tabule2.jpg",
       "popis": "Tabule ve velkém sále",
       "kategorie": "salonky",
       "tvar": "vysoka"
     },
     {
-      "obrazek": "img/sal-sampanske.jpg",
+      "obrazek": "/img/sal-sampanske.jpg",
       "popis": "Přípitek šampaňským",
       "kategorie": "salonky",
       "tvar": "vysoka"
     },
     {
-      "obrazek": "img/s70-tabule.jpg",
+      "obrazek": "/img/s70-tabule.jpg",
       "popis": "Velký sál",
       "kategorie": "salonky",
       "tvar": "normalni"
     },
     {
-      "obrazek": "img/koutek.jpg",
+      "obrazek": "/img/koutek.jpg",
       "popis": "Dětský koutek",
       "kategorie": "venku",
       "tvar": "normalni"
     },
     {
-      "obrazek": "img/koutek-domecek.jpg",
+      "obrazek": "/img/koutek-domecek.jpg",
       "popis": "Dětský domeček se skluzavkou",
       "kategorie": "venku",
       "tvar": "vysoka"
     },
     {
-      "obrazek": "img/koutek-domecek2.jpg",
+      "obrazek": "/img/koutek-domecek2.jpg",
       "popis": "Dětský domeček",
       "kategorie": "venku",
       "tvar": "normalni"
     },
     {
-      "obrazek": "img/zahradka2.jpg",
+      "obrazek": "/img/zahradka2.jpg",
       "popis": "Krytá zahrádka",
       "kategorie": "venku",
       "tvar": "siroka"
     },
     {
-      "obrazek": "img/jidlo-svickova.jpg",
+      "obrazek": "/img/jidlo-svickova.jpg",
       "popis": "Svíčková na smetaně",
       "kategorie": "jidlo",
       "tvar": "vysoka"
     },
     {
-      "obrazek": "img/jidlo-gril-mix.jpg",
+      "obrazek": "/img/jidlo-gril-mix.jpg",
       "popis": "Mix masa z grilu",
       "kategorie": "jidlo",
       "tvar": "normalni"
     },
     {
-      "obrazek": "img/jidlo-panenka.jpg",
+      "obrazek": "/img/jidlo-panenka.jpg",
       "popis": "Valašská panenka",
       "kategorie": "jidlo",
       "tvar": "vysoka"
     },
     {
-      "obrazek": "img/jidlo-medailonky.jpg",
+      "obrazek": "/img/jidlo-medailonky.jpg",
       "popis": "Medailonky z panenky na hříbcích",
       "kategorie": "jidlo",
       "tvar": "normalni"
     },
     {
-      "obrazek": "img/jidlo-smazeny-syr.jpg",
+      "obrazek": "/img/jidlo-smazeny-syr.jpg",
       "popis": "Smažený sýr",
       "kategorie": "jidlo",
       "tvar": "siroka"
     },
     {
-      "obrazek": "img/jidlo-jatyrka.jpg",
+      "obrazek": "/img/jidlo-jatyrka.jpg",
       "popis": "Husí jatýrka",
       "kategorie": "jidlo",
       "tvar": "normalni"
     },
     {
-      "obrazek": "img/jidlo-losos.jpg",
+      "obrazek": "/img/jidlo-losos.jpg",
       "popis": "Steak z lososa",
       "kategorie": "jidlo",
       "tvar": "normalni"
     },
     {
-      "obrazek": "img/jidlo-salat.jpg",
+      "obrazek": "/img/jidlo-salat.jpg",
       "popis": "Salát s kuřecím masem",
       "kategorie": "jidlo",
       "tvar": "normalni"
     },
     {
-      "obrazek": "img/raut-sal2.jpg",
+      "obrazek": "/img/raut-sal2.jpg",
       "popis": "Raut v salonku",
       "kategorie": "jidlo",
       "tvar": "vysoka"
     },
     {
-      "obrazek": "img/raut-misa.jpg",
+      "obrazek": "/img/raut-misa.jpg",
       "popis": "Mísa na raut",
       "kategorie": "jidlo",
       "tvar": "siroka"
     },
     {
-      "obrazek": "img/raut-syry.jpg",
+      "obrazek": "/img/raut-syry.jpg",
       "popis": "Sýrová mísa",
       "kategorie": "jidlo",
       "tvar": "normalni"
     },
     {
-      "obrazek": "img/raut-sunka.jpg",
+      "obrazek": "/img/raut-sunka.jpg",
       "popis": "Mísa se šunkou",
       "kategorie": "jidlo",
       "tvar": "normalni"
     },
     {
-      "obrazek": "img/raut-jednohubky.jpg",
+      "obrazek": "/img/raut-jednohubky.jpg",
       "popis": "Jednohubky na raut",
       "kategorie": "jidlo",
       "tvar": "normalni"
