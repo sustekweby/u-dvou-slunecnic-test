@@ -144,6 +144,7 @@ collections:
                 label_singular: skupinu
                 widget: list
                 collapsed: true
+                minimize_collapsed: true
                 summary: "{{fields.nazev}}"
                 fields:
                   - { name: nazev, label: "Název skupiny (např. Polévky)", widget: string }
@@ -152,6 +153,7 @@ collections:
                     label_singular: položku
                     widget: list
                     collapsed: true
+                    minimize_collapsed: true
                     summary: "{{fields.nazev}} – {{fields.cena}}"
                     fields:
                       - { name: gramaz, label: "Gramáž / objem", widget: string, required: false }
