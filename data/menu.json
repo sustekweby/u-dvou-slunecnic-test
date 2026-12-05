@@ -142,11 +142,11 @@
     "popis": "Dvě speciality kuchaře na sobotu a neděli. Nabídku zveřejňujeme v sobotu ráno.",
     "jidla": [
       {
-        "nazev": "hamburger 200g",
-        "cena": 349
+        "nazev": "Hovězí hamburger se slaninou a cheddarem, steakové hranolky",
+        "cena": 220
       },
       {
-        "nazev": "Lasagne",
+        "nazev": "Pečená vepřová žebra na medu a pivu, chléb",
         "cena": 230
       }
     ]
