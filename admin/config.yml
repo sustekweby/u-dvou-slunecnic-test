@@ -12,7 +12,7 @@ backend:
     deleteMedia: "Smazání fotky {{path}}"
 
 media_folder: img/uploads
-public_folder: img/uploads
+public_folder: /img/uploads
 
 collections:
   - name: obsah
