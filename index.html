@@ -195,6 +195,8 @@ html{background:linear-gradient(180deg,var(--forest) 0 50%,var(--forest-deep) 50
 .card-tag{position:absolute;top:-14px;left:24px;font-family:var(--body);font-weight:800;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;background:var(--forest);color:var(--chalk);padding:7px 28px 7px 14px;clip-path:polygon(0 0,100% 0,calc(100% - 10px) 50%,100% 100%,0 100%)}
 .card-tag.wk{background:var(--gold);color:var(--forest)}
 .dish .n.star{background:var(--forest);color:var(--gold-soft);font-size:15px;box-shadow:0 0 0 3px var(--cream),0 0 0 4px rgba(227,178,60,.8)}
+.week{display:inline-flex;align-items:center;gap:10px;margin-top:12px;font-weight:700;font-size:13.5px;letter-spacing:.08em;text-transform:uppercase;color:#9A7417}
+.week::before{content:"";width:24px;height:1px;background:var(--gold)}
 .dish .p{font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
 .weekend-pics{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
 .cloche{margin-top:20px;background:var(--forest);color:var(--chalk);border-radius:4px;padding:22px 20px 20px;display:flex;align-items:center;gap:22px;position:relative;overflow:hidden;outline:1px solid rgba(227,178,60,.55);outline-offset:-6px}
@@ -574,6 +576,7 @@ form.res .confirm{grid-column:1/-1;font-size:14px;color:var(--muted);border-left
     <div>
       <div class="eyebrow">Polední nabídka</div>
       <h2>Denní menu a víkendová nabídka</h2>
+      <p class="week" id="weekLabel" hidden></p>
       <p class="lead">Od pondělí do pátku vaříme každý den jiné menu. O víkendu pro vás připravujeme dvě speciální jídla, která zveřejníme vždy v sobotu ráno.</p>
       <div class="tabs" role="tablist" id="tabs"></div>
     </div>
@@ -940,6 +943,7 @@ function show(i){
     (m.weekend?CLOCHE:'');
 }
 function renderMenu(M){
+  const wl=document.getElementById('weekLabel');if(M.tyden&&String(M.tyden).trim()){wl.textContent='Týden '+String(M.tyden).trim();wl.hidden=false}else wl.hidden=true;
   MENU=[...(M.dny||[]).filter(d=>d&&d.den),...(M.vikend?[{...M.vikend,den:'Víkend',weekend:true}]:[])];
   tabs.innerHTML='';
   MENU.forEach((m,i)=>{const b=document.createElement('button');b.className='tab'+(m.weekend?' weekend':'');b.setAttribute('role','tab');b.type='button';b.innerHTML=`${esc(m.den)}<small>${esc(m.datum)}</small>`;b.addEventListener('click',()=>show(i));tabs.appendChild(b)});
