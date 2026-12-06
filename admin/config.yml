@@ -114,6 +114,23 @@ collections:
           - { name: telefon, label: "Telefon na rezervace", widget: string }
           - { name: stravenky, label: "Stravenky, které přijímáme", widget: list, field: { name: nazev, label: Název, widget: string } }
 
+      - name: pivo
+        label: "Pivnice – Načepujeme vám"
+        file: data/pivo.json
+        fields:
+          - { name: text, label: "Text pod nadpisem „Pivo z tanku, jaké nemá každý“", widget: text, required: false }
+          - name: piva
+            label: Piva na čepu
+            label_singular: pivo
+            widget: list
+            summary: "{{fields.stupen}} {{fields.nazev}} – {{fields.cena}},-"
+            fields:
+              - { name: stupen, label: "Stupeň (např. 10°, 12° nebo 0,0)", widget: string, required: false }
+              - { name: nazev, label: "Název piva", widget: string }
+              - { name: tank, label: "Z tanku (zlatý štítek)", widget: boolean, default: false, required: false }
+              - { name: popis, label: "Popisek (např. 0,5 l za 45 Kč · 0,3 l za 28 Kč)", widget: string, required: false }
+              - { name: cena, label: "Velká cena vpravo (Kč)", widget: number, value_type: int, required: false }
+
       - name: galerie
         label: Fotogalerie
         file: data/galerie.json
