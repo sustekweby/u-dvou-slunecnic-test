@@ -1,7 +1,31 @@
 {
   "oznameni": "",
   "vanoce": {
-    "zobrazit": true
+    "zobrazit": true,
+    "nadpis": "Otevírací doba o Vánocích",
+    "text": "Děkujeme za přízeň a přejeme **krásné svátky**!",
+    "radky": [
+      {
+        "den": "Čt 24. 12. – Štědrý den",
+        "cas": "Zavřeno"
+      },
+      {
+        "den": "Pá 25. 12.",
+        "cas": "11:00–22:00"
+      },
+      {
+        "den": "So 26. 12.",
+        "cas": "11:00–24:00"
+      },
+      {
+        "den": "Čt 31. 12. – Silvestr",
+        "cas": "10:30–16:00"
+      },
+      {
+        "den": "Pá 1. 1.",
+        "cas": "Zavřeno"
+      }
+    ]
   },
   "otevirame": "10:30",
   "zavirame_ne_ct": "23:00",
