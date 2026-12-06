@@ -1,0 +1,26 @@
+{
+  "text": "V pivnici se šálami fandíme spolu, stadion je kousek od nás. Radegast vám načepujeme přímo z tanku, čerstvý a nepasterizovaný, k tomu klasickou Plzeň a jídla k pivu. Vedle je restaurace s krbem a grilem na dřevěném uhlí.",
+  "piva": [
+    {
+      "stupen": "10°",
+      "nazev": "Radegast Rázná",
+      "tank": true,
+      "popis": "0,5 l za 45 Kč · 0,3 l za 28 Kč · i řezané",
+      "cena": 45
+    },
+    {
+      "stupen": "12°",
+      "nazev": "Plzeň",
+      "tank": false,
+      "popis": "Pilsner Urquell · 0,5 l za 61 Kč · 0,3 l za 38 Kč",
+      "cena": 61
+    },
+    {
+      "stupen": "0,0",
+      "nazev": "Birell světlý a pomelo-grep",
+      "tank": false,
+      "popis": "čepovaný nealko, k tomu Kofola z čepu",
+      "cena": 46
+    }
+  ]
+}
