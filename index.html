@@ -692,8 +692,8 @@ form.res .confirm{grid-column:1/-1;font-size:14px;color:var(--muted);border-left
     <div>
       <div class="eyebrow">Pivnice a restaurace</div>
       <h2>Pivo z tanku, jaké nemá každý</h2>
-      <p class="lead">V pivnici se šálami fandíme spolu, stadion je kousek od nás. Radegast vám načepujeme přímo z tanku, čerstvý a nepasterizovaný, k tomu klasickou Plzeň a jídla k pivu. Vedle je restaurace s krbem a grilem na dřevěném uhlí.</p>
-      <div class="taps">
+      <p class="lead" id="pivoText">V pivnici se šálami fandíme spolu, stadion je kousek od nás. Radegast vám načepujeme přímo z tanku, čerstvý a nepasterizovaný, k tomu klasickou Plzeň a jídla k pivu. Vedle je restaurace s krbem a grilem na dřevěném uhlí.</p>
+      <div class="taps" id="taps">
         <div class="tap"><span class="deg">10°</span><span><b>Radegast Rázná</b> <span class="badge">Z tanku</span><br><small>0,5 l za 45 Kč · 0,3 l za 28 Kč · i řezané</small></span><span class="price">45,-</span></div>
         <div class="tap"><span class="deg">12°</span><span><b>Plzeň</b><br><small>Pilsner Urquell · 0,5 l za 61 Kč · 0,3 l za 38 Kč</small></span><span class="price">61,-</span></div>
         <div class="tap"><span class="deg">0,0</span><span><b>Birell světlý a pomelo-grep</b><br><small>čepovaný nealko, k tomu Kofola z čepu</small></span><span class="price">46,-</span></div>
@@ -1103,6 +1103,13 @@ getJSON('data/info.json').then(renderInfo).catch(()=>{});
 getJSON('data/menu.json').then(renderMenu).catch(()=>{card.innerHTML='<p class="note">Menu se nepodařilo načíst.</p>'});
 getJSON('data/listek.json').then(renderListek).catch(()=>{});
 getJSON('data/galerie.json').then(renderGalerie).catch(()=>{});
+function renderPivo(P){
+  if(P.text&&P.text.trim())document.getElementById('pivoText').textContent=P.text.trim();
+  const list=(P.piva||[]).filter(p=>p&&p.nazev);if(!list.length)return;
+  const cena=c=>c===undefined||c===null||c===''?'':esc(c)+',-';
+  document.getElementById('taps').innerHTML=list.map(p=>`<div class="tap"><span class="deg">${esc(p.stupen||'')}</span><span><b>${esc(p.nazev)}</b>${p.tank?' <span class="badge">Z tanku</span>':''}${p.popis?'<br><small>'+esc(p.popis)+'</small>':''}</span><span class="price">${cena(p.cena)}</span></div>`).join('');
+}
+getJSON('data/pivo.json').then(renderPivo).catch(()=>{});
 </script>
 
 </body></html>
