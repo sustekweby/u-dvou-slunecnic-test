@@ -54,6 +54,8 @@ collections:
             fields:
               - { name: datum, label: "Datum (např. 5.–6. 12.)", widget: string }
               - { name: popis, label: "Krátký text pod nadpisem", widget: text, required: false }
+              - { name: polevka, label: "Víkendová polévka (prázdné = nezobrazí se)", widget: string, required: false }
+              - { name: polevka_cena, label: "Cena polévky (Kč)", widget: number, value_type: int, required: false }
               - name: jidla
                 label: Jídla
                 label_singular: jídlo
@@ -69,6 +71,24 @@ collections:
         file: data/info.json
         fields:
           - { name: oznameni, label: "Oznámení nahoře na webu (např. Na Štědrý den máme zavřeno). Prázdné = nic se nezobrazí.", widget: text, required: false }
+          - name: vanoce
+            label: "🎄 Vánoční otevírací doba"
+            widget: object
+            required: false
+            collapsed: true
+            fields:
+              - { name: zobrazit, label: "Zobrazit na webu (zakliknuto = tlačítko i sekce jsou vidět, odkliknuto = schované, vyplněné časy zůstanou uložené)", widget: boolean, default: true, required: false }
+              - { name: nadpis, label: "Nadpis", widget: string, required: false, hint: "Např. Otevírací doba o Vánocích 2026. Prázdné = Vánoční otevírací doba." }
+              - { name: text, label: "Text (přání, poznámka)", widget: text, required: false, hint: "Tučně: **text**. Nový odstavec: prázdný řádek." }
+              - name: radky
+                label: Dny a časy
+                label_singular: den
+                widget: list
+                required: false
+                summary: "{{fields.den}}: {{fields.cas}}"
+                fields:
+                  - { name: den, label: "Den (např. Út 24. 12. – Štědrý den)", widget: string }
+                  - { name: cas, label: "Čas (např. 10:30–14:00 nebo Zavřeno)", widget: string }
           - { name: otevirame, label: "Otevíráme v (pro zelenou tečku „Právě otevřeno“)", widget: string, hint: "Formát 10:30" }
           - { name: zavirame_ne_ct, label: "Zavíráme neděle–čtvrtek", widget: string, hint: "Formát 23:00" }
           - { name: zavirame_pa_so, label: "Zavíráme pátek–sobota", widget: string, hint: "Formát 24:00" }
