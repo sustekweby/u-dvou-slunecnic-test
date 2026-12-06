@@ -433,6 +433,35 @@ button.tour-pic{display:block;border:0;padding:0;cursor:pointer;background:var(-
 .notice b{color:var(--gold-soft)}
 @media (max-width:600px){.notice{font-size:14.5px;padding:11px 18px;gap:10px}}
 .gcard #iTakeaway p+p,.gcard #iRes p+p{margin-top:8px}
+/* Vánoční otevírací doba (zobrazí se jen když je vyplněná v administraci) */
+.btn-xmas{position:relative;overflow:hidden;background:var(--forest-deep);color:var(--gold-soft);border:1.5px solid var(--gold);padding-bottom:calc(var(--btn-pb,14px) + 4px);box-shadow:0 8px 20px -10px rgba(0,0,0,.6)}
+.btn-xmas::after{content:"";position:absolute;left:0;right:0;bottom:0;height:5px;background:repeating-linear-gradient(90deg,#8E1F2B 0 14px,var(--gold) 14px 16px,var(--forest) 16px 30px,var(--gold) 30px 32px)}
+.btn-xmas:hover{background:var(--forest);color:#fff}
+.btn-xmas svg{color:var(--gold-soft);flex:none}
+@media (max-width:700px){.hero .actions .btn-xmas{flex-basis:100%;justify-content:center}}
+.xmas{position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 0%,#215C43 0%,var(--forest-deep) 70%);color:var(--chalk);padding-block:84px}
+.xmas::before,.xmas::after{content:"";position:absolute;left:0;right:0;height:14px;background:repeating-linear-gradient(90deg,#8E1F2B 0 26px,var(--gold) 26px 30px,var(--forest-deep) 30px 56px,var(--gold) 56px 60px);opacity:.9}
+.xmas::before{top:0}.xmas::after{bottom:0}
+.xmas-snow{position:absolute;inset:0;pointer-events:none;opacity:.22;background-image:radial-gradient(circle at 20% 30%,#fff 0 1.5px,transparent 2.5px),radial-gradient(circle at 70% 60%,#fff 0 1px,transparent 2px),radial-gradient(circle at 45% 80%,#fff 0 1.2px,transparent 2.2px),radial-gradient(circle at 85% 20%,#fff 0 1.6px,transparent 2.6px);background-size:140px 140px,90px 90px,120px 120px,170px 170px}
+.xmas-in{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+@media (max-width:860px){.xmas-in{grid-template-columns:1fr;gap:28px}}
+.xmas .eyebrow{background:var(--gold);color:var(--forest-deep)}
+.xmas h2{color:var(--gold-soft)}
+.xmas-flake{display:inline-grid;place-items:center;width:52px;height:52px;border-radius:50%;border:1.5px solid var(--gold);color:var(--gold-soft);margin-bottom:16px}
+.xmas-flake svg{width:26px;height:26px}
+.xmas-text{margin-top:14px;font-size:17px;opacity:.88;max-width:32em}
+.xmas-text p+p{margin-top:8px}
+.xmas-text b{color:var(--gold-soft)}
+.xmas-card{background:var(--cream);color:var(--ink);border-radius:10px;padding:26px clamp(18px,4vw,34px);outline:1px solid rgba(227,178,60,.7);outline-offset:-8px;box-shadow:0 0 0 6px rgba(255,255,255,.08),0 24px 50px -24px rgba(0,0,0,.7)}
+.xmas-card dl{display:grid;grid-template-columns:auto 1fr;gap:0;margin:0}
+.xmas-card dt,.xmas-card dd{padding:12px 0;border-bottom:1px dashed var(--line);margin:0}
+.xmas-card dt{font-weight:700;color:var(--forest);padding-right:20px}
+.xmas-card dd{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+.xmas-card dd.closed{color:#8E1F2B;font-weight:800}
+.xmas-card dt:nth-last-of-type(1),.xmas-card dd:last-child{border-bottom:0}
+/* Polévka u víkendové nabídky */
+.dish .n.bowl{background:var(--cream);color:var(--forest);box-shadow:0 0 0 3px var(--cream),0 0 0 4px rgba(227,178,60,.8)}
+.dish .n.bowl svg{width:16px;height:16px}
 /* Důležité informace pro hosty */
 .guest{background:var(--cream)}
 .guest-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:40px}
@@ -524,6 +553,7 @@ form.res .confirm{grid-column:1/-1;font-size:14px;color:var(--muted);border-left
         <a class="btn btn-gold" href="#rezervace">Rezervovat stůl</a>
         <a class="btn btn-ghost" href="#nabidka">Dnešní menu</a>
         <a class="btn btn-ghost" href="#salonky">Salonky pro akce</a>
+        <a class="btn btn-xmas" id="xmasBtn" href="#vanoce" hidden><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7"/><path d="M9.5 3.5L12 6l2.5-2.5M9.5 20.5L12 18l2.5 2.5M4 10.2l3.4.9-.9-3.4M20 13.8l-3.4-.9.9 3.4M4 13.8l3.4-.9-.9 3.4M20 10.2l-3.4.9.9-3.4"/></svg><span>Vánoční otevírací doba</span></a>
       </div>
     </div>
     <div class="hero-foot">
@@ -583,6 +613,19 @@ form.res .confirm{grid-column:1/-1;font-size:14px;color:var(--muted);border-left
     <div>
       <div class="menu-card" id="menuCard" role="tabpanel" aria-live="polite"></div>
     </div>
+  </div>
+</section>
+
+<section class="xmas" id="vanoce" hidden>
+  <div class="xmas-snow" aria-hidden="true"></div>
+  <div class="wrap xmas-in">
+    <div class="xmas-head">
+      <span class="xmas-flake" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7"/><path d="M9.5 3.5L12 6l2.5-2.5M9.5 20.5L12 18l2.5 2.5M4 10.2l3.4.9-.9-3.4M20 13.8l-3.4-.9.9 3.4M4 13.8l3.4-.9-.9 3.4M20 10.2l-3.4.9.9-3.4"/></svg></span>
+      <div class="eyebrow">Vánoce a Nový rok</div>
+      <h2 id="xmasTitle">Vánoční otevírací doba</h2>
+      <div class="xmas-text" id="xmasText"></div>
+    </div>
+    <div class="xmas-card"><dl id="xmasRows"></dl></div>
   </div>
 </section>
 
@@ -918,7 +961,18 @@ function renderInfo(I){
   if(I.oteviraci_doba)set('hoursBox',I.oteviraci_doba.map(r=>`<div><span>${esc(r.dny)}</span><b>${esc(r.cas)}</b></div>`).join('')+'<div><span>Denní menu</span><b>Po–Pá od 11:00</b></div>');
   const n=document.getElementById('notice');
   if(I.oznameni&&I.oznameni.trim()){n.innerHTML=md(I.oznameni);n.hidden=false}else n.hidden=true;
+  renderXmas(I.vanoce||{});
   status(I);
+}
+function renderXmas(V){
+  const rows=(V.radky||[]).filter(r=>r&&(r.den||r.cas)),txt=(V.text||'').trim();
+  const on=V.zobrazit!==false&&(rows.length>0||txt.length>0);
+  document.getElementById('vanoce').hidden=!on;document.getElementById('xmasBtn').hidden=!on;
+  if(!on)return;
+  if(V.nadpis)document.getElementById('xmasTitle').textContent=V.nadpis;
+  document.getElementById('xmasText').innerHTML=txt?md(txt):'';
+  document.getElementById('xmasRows').innerHTML=rows.map(r=>`<dt>${esc(r.den)}</dt><dd${/zav[řr]eno/i.test(r.cas||'')?' class="closed"':''}>${esc(r.cas)}</dd>`).join('');
+  const card=document.querySelector('.xmas-card');card.hidden=!rows.length;
 }
 function status(I){
   const d=new Date(),m=d.getHours()*60+d.getMinutes(),late=d.getDay()===5||d.getDay()===6;
@@ -939,6 +993,7 @@ function show(i){
   const items=(m.jidla||[]).filter(j=>j&&j.nazev);
   card.innerHTML=`<span class="card-tag${m.weekend?' wk':''}">${m.weekend?'Sobota a neděle':'Polední menu'}</span><div class="day"><h3>${m.weekend?'Víkendová nabídka':esc(m.den)+' '+esc(m.datum)}</h3><span class="soup">${m.weekend?esc(m.datum):(m.polevka?'Polévka: '+esc(m.polevka):'')}</span></div>`+
     (m.weekend&&m.popis?`<p class="note" style="margin:10px 0 4px">${esc(m.popis)}</p>`:'')+
+    (m.weekend&&m.polevka?`<div class="dish"><span class="n bowl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11h18a9 9 0 0 1-18 0z"/><path d="M8 7c0-1.5 1-1.5 1-3M12 7c0-1.5 1-1.5 1-3M16 7c0-1.5 1-1.5 1-3"/></svg></span><span class="t">Polévka: ${esc(m.polevka)}</span><span class="p">${m.polevka_cena?esc(m.polevka_cena)+' Kč':''}</span></div>`:'')+
     (items.length?items.map((it,k)=>`<div class="dish"><span class="n${m.weekend?' star':''}">${m.weekend?'★':k+1}</span><span class="t">${esc(it.nazev)}</span><span class="p">${it.cena?esc(it.cena)+' Kč':''}</span></div>`).join(''):`<p class="note" style="margin:14px 0">${m.weekend?'Víkendovou nabídku zveřejníme v sobotu ráno.':'Menu pro tento den připravujeme.'}</p>`)+
     (m.weekend?CLOCHE:'');
 }
