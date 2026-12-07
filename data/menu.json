@@ -3,27 +3,23 @@
   "dny": [
     {
       "den": "Pondělí",
-      "datum": "30. 11.",
+      "datum": "7.12.",
       "polevka": "Maďarská zelná",
       "jidla": [
         {
-          "nazev": "Kuřecí křidélka v bylinkové krustě, zelný salát s koprem, italská ciabatta",
+          "nazev": "Vepřové nudličky po námořnicku, rýže / knedlík / těstovina\t",
           "cena": 145
         },
         {
-          "nazev": "Vepřová pečínka, smetanová játrová omáčka, rýže / knedlík / těstovina",
+          "nazev": "Kuřecí prsíčko se šunkou a sázeným vejcem, vařený brambor, tatarka",
           "cena": 145
         },
         {
-          "nazev": "Medailonky „dvou barev“ (kuřecí, vepřové) na špekových fazolkách, vařený brambor",
-          "cena": 145
-        },
-        {
-          "nazev": "Česnekové řízečky z vepřové panenky, šťouchaný brambor, okurek",
+          "nazev": "Vepř. panenka s krémovou koňakovo-pepřovou omáčkou, americké brambory\t",
           "cena": 169
         },
         {
-          "nazev": "Filátko z candáta s olivovou krustou, vařený brambor",
+          "nazev": "Kovářský masový špíz na sedláckých bramborách, hořčicový dip",
           "cena": 189
         }
       ]
