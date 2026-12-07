@@ -26,27 +26,23 @@
     },
     {
       "den": "Úterý",
-      "datum": "1. 12.",
-      "polevka": "zelna",
+      "datum": "8. 12.",
+      "polevka": "Slepičí vývar s celestýnskými nudlemi a zeleninou ",
       "jidla": [
         {
-          "nazev": "Zvěřinové výpečky, červené zelí, houskový knedlík",
+          "nazev": "Pečené kuřecí stehno na slanině, dušená rýže, salát Coleslaw",
           "cena": 145
         },
         {
-          "nazev": "Masová směs po maďarsku v domácím bramboráku",
+          "nazev": "Moravský vrabec, dušené zelí, houskový a bramborový knedlík",
           "cena": 145
         },
         {
-          "nazev": "Vepřová flákota s koňakovo-pepřovou omáčkou, americké brambory",
-          "cena": 145
-        },
-        {
-          "nazev": "Česnekové řízečky z vepřové panenky, šťouchaný brambor, okurek",
+          "nazev": "Vepř. panenka s krémovou koňakovo-pepřovou omáčkou, americké brambory",
           "cena": 169
         },
         {
-          "nazev": "Steak z tuňáka s červenou cibulkou a vejcem, vařený brambor",
+          "nazev": "Kovářský masový špíz na sedláckých bramborách, hořčicový dip",
           "cena": 189
         }
       ]
