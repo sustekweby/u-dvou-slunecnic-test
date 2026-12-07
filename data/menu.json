@@ -126,19 +126,27 @@
     }
   ],
   "vikend": {
-    "datum": "5.–6. 12.",
+    "datum": "12.–13. 12.",
     "popis": "Dvě speciality kuchaře na sobotu a neděli. Nabídku zveřejňujeme v sobotu ráno.",
     "jidla": [
       {
-        "nazev": "Hovězí hamburger se slaninou a cheddarem, steakové hranolky",
-        "cena": 220
+        "nazev": "Pečená jitrnička, dušené kysané zelí, vařený brambor",
+        "cena": 179
       },
       {
-        "nazev": "Pečená vepřová žebr a na medu a pivu, chléb",
-        "cena": 230
+        "nazev": "Kuřecí prsíčko na listovém špenátu,  steakové hranolky",
+        "cena": 229
+      },
+      {
+        "nazev": "Marlenka ",
+        "cena": 69
+      },
+      {
+        "nazev": "Dezert s domácí šlehačkou - dle nabídky ",
+        "cena": 69
       }
     ],
-    "polevka": "Hovězí vývar s nudlemi",
-    "polevka_cena": 55
+    "polevka": "Maďarská zelná s uzeninou                  ",
+    "polevka_cena": 66
   }
 }
