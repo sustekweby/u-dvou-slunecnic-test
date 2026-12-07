@@ -49,19 +49,15 @@
     },
     {
       "den": "Středa",
-      "datum": "2. 12.",
-      "polevka": "Bramboračka",
+      "datum": "9. 12.",
+      "polevka": "Zeleninová ",
       "jidla": [
         {
-          "nazev": "Kuřecí prsíčko po lošticku (vysočina, tvarůžek), restované halušky",
+          "nazev": "Hrachová kaše, trampské cigáro, chléb, cibulka",
           "cena": 145
         },
         {
-          "nazev": "Vepřová líčka na bylinkách a červeném víně, šťouchaný brambor",
-          "cena": 145
-        },
-        {
-          "nazev": "Segedínský guláš, houskový knedlík / pečivo",
+          "nazev": "Vepřová játra na roštu, steakové hranolky, farmářský dresink",
           "cena": 145
         },
         {
@@ -69,7 +65,7 @@
           "cena": 169
         },
         {
-          "nazev": "Hovězí hamburger se slaninou, cheddarem a sázeným vejcem, steakové hranolky",
+          "nazev": "Smažený telecí řízek, vařený brambor, okurek\t",
           "cena": 189
         }
       ]
