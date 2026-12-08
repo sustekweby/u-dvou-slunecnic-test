@@ -1,7 +1,7 @@
 {
   "oznameni": "",
   "vanoce": {
-    "zobrazit": true,
+    "zobrazit": false,
     "nadpis": "Otevírací doba o Vánocích",
     "text": "Děkujeme za přízeň a přejeme **krásné svátky**!",
     "radky": [
