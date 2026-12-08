@@ -1,7 +1,7 @@
 {
   "oznameni": "",
   "vanoce": {
-    "zobrazit": false,
+    "zobrazit": true,
     "nadpis": "Otevírací doba o Vánocích",
     "text": "Děkujeme za přízeň a přejeme **krásné svátky**!",
     "radky": [
@@ -14,24 +14,28 @@
         "cas": "Zavřeno"
       },
       {
-        "den": "So 26. 12. - St 30.12.",
+        "den": "So 26. 12. - Ne 27.12.",
         "cas": "Běžná otevírací doba"
       },
       {
-        "den": "Čt 31.12. – Silvestr",
-        "cas": "10:30–16:00"
+        "den": "Po 28.12. ",
+        "cas": "Restaurace 10:00-15:00 Pivnice 10:00-23:00 ( Teplá kuchyně do 15:00 , poté pouze studená kuchyně )"
       },
       {
-        "den": "Pá 1.1. Nový rok",
+        "den": "Út 29.12 - St 30.12. ",
+        "cas": "Běžná otevírací doba"
+      },
+      {
+        "den": "Čt 31.12. - Silvestr",
+        "cas": "Restaurace 10:00 - 17:00  Pivnice 10:00 - 17:00"
+      },
+      {
+        "den": "Pá 1.1. - Nový rok  ",
         "cas": "Zavřeno"
       },
       {
-        "den": "So 2.1.",
-        "cas": "10:30–23:00"
-      },
-      {
-        "den": "Ne 3.1. ",
-        "cas": "10:30–23:00"
+        "den": "So 2.1. - Ne 3.1. ",
+        "cas": "Běžná otevírací doba"
       }
     ]
   },
