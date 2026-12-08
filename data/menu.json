@@ -73,53 +73,45 @@
     {
       "den": "Čtvrtek",
       "datum": "10. 12.",
-      "polevka": "Rajská s těstovinou",
+      "polevka": "Dršťková / Slepičí vývar   ",
       "jidla": [
         {
-          "nazev": "Sázené a vařené vejce, listový špenát se smetanou, bramboráčky",
+          "nazev": "Smažený sýr se šunkou, vařený brambor, tatarka",
           "cena": 145
         },
         {
-          "nazev": "Smažený sýrový špíz, vařený brambor, tatarka",
+          "nazev": "Špikované hovězí maso, žampionová omáčka, rýže / knedlík / těstovina",
           "cena": 145
         },
         {
-          "nazev": "Hovězí španělský ptáček, dušená rýže",
+          "nazev": "Vepřová panenka na slovenských haluškách s brynzovým dipem",
           "cena": 169
         },
         {
-          "nazev": "Steak z vepřové panenky 4 chutí (med, sýr, žampiony, provensál), vařený brambor",
-          "cena": 169
-        },
-        {
-          "nazev": "Hovězí hamburger se slaninou, cheddarem a sázeným vejcem, steakové hranolky",
-          "cena": 189
+          "nazev": "Smažený telecí řízek, vařený brambor, okurek",
+          "cena": 187
         }
       ]
     },
     {
       "den": "Pátek",
       "datum": "11. 12.",
-      "polevka": "Slepičí vývar s nudlemi a zeleninou",
+      "polevka": "Valašská kyselice  ",
       "jidla": [
         {
-          "nazev": "Pečená jitrnička, dušené kysané zelí, vařený brambor",
+          "nazev": "Hovězí guláš s beraním rohem, houskový knedlík / pečivo",
           "cena": 145
         },
         {
-          "nazev": "Tacos s kuřecími stripsy a grilovanou zeleninou, koktejlový dresink",
+          "nazev": "½ kuřecí řízek, ½ vepřový řízek, bramborový salát",
           "cena": 145
         },
         {
-          "nazev": "Vykoštěné králičí hřbety se smetanovou omáčkou, houskový knedlík / halušky",
-          "cena": 145
+          "nazev": "Vepřová panenka na hříbkových tagliatellích sypaná parmazánem",
+          "cena": 167
         },
         {
-          "nazev": "Steak z vepřové panenky 4 chutí (med, sýr, žampiony, provensál), vařený brambor",
-          "cena": 169
-        },
-        {
-          "nazev": "Hovězí hamburger se slaninou, cheddarem a sázeným vejcem, steakové hranolky",
+          "nazev": "Steak z jelení kýty na tymiánu a jalovci, opékaný brambor, cibulové chutney",
           "cena": 189
         }
       ]
@@ -128,25 +120,8 @@
   "vikend": {
     "datum": "12.–13. 12.",
     "popis": "Dvě speciality kuchaře na sobotu a neděli. Nabídku zveřejňujeme v sobotu ráno.",
-    "jidla": [
-      {
-        "nazev": "Pečená jitrnička, dušené kysané zelí, vařený brambor",
-        "cena": 179
-      },
-      {
-        "nazev": "Kuřecí prsíčko na listovém špenátu,  steakové hranolky",
-        "cena": 229
-      },
-      {
-        "nazev": "Marlenka ",
-        "cena": 69
-      },
-      {
-        "nazev": "Dezert s domácí šlehačkou - dle nabídky ",
-        "cena": 69
-      }
-    ],
-    "polevka": "Maďarská zelná s uzeninou                  ",
-    "polevka_cena": 66
+    "jidla": [],
+    "polevka": "             ",
+    "polevka_cena": 68
   }
 }
