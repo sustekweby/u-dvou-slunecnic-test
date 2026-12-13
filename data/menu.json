@@ -1,25 +1,25 @@
 {
-  "tyden": "7. 12. – 11. 12.",
+  "tyden": "14. 12. – 18. 12.",
   "dny": [
     {
       "den": "Pondělí",
-      "datum": "7.12.",
-      "polevka": "Čočková",
+      "datum": "14.12.",
+      "polevka": "Luštěninová",
       "jidla": [
         {
-          "nazev": "Vepřové nudličky po námořnicku, rýže / knedlík / těstovina\t",
+          "nazev": "Pikantní kuřecí steak s chilli sweet omáčkou a feferony, americké brambory\t",
           "cena": 145
         },
         {
-          "nazev": "Kuřecí prsíčko se šunkou a sázeným vejcem, vařený brambor, tatarka",
+          "nazev": "Smažený holandský řízek, bramborová kaše, okurek",
           "cena": 145
         },
         {
-          "nazev": "Vepř. panenka s krémovou koňakovo-pepřovou omáčkou, americké brambory\t",
+          "nazev": "Vepřová panenka „Wellington“(v listovém těstě), grilovaná zelenina, demi glace\t",
           "cena": 169
         },
         {
-          "nazev": "Kovářský masový špíz na sedláckých bramborách, hořčicový dip",
+          "nazev": "Filátko z lososa na čerstvých bylinkách, bramborová kaše",
           "cena": 189
         }
       ]
