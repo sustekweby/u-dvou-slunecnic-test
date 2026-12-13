@@ -120,16 +120,7 @@
   "vikend": {
     "datum": "19.–20. 12.",
     "popis": "Speciality kuchaře na sobotu a neděli. Nabídku zveřejňujeme v sobotu ráno.",
-    "jidla": [
-      {
-        "nazev": "Marlenka",
-        "cena": 69
-      },
-      {
-        "nazev": "Dezert - dle nabídky",
-        "cena": 84
-      }
-    ],
+    "jidla": [],
     "polevka": "",
     "polevka_cena": 69
   }
