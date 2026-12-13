@@ -118,17 +118,9 @@
     }
   ],
   "vikend": {
-    "datum": "12.–13. 12.",
+    "datum": "19.–20. 12.",
     "popis": "Speciality kuchaře na sobotu a neděli. Nabídku zveřejňujeme v sobotu ráno.",
     "jidla": [
-      {
-        "nazev": "Moravský vrabec, dušené zelí, houskový  a bramborový knedlík",
-        "cena": 189
-      },
-      {
-        "nazev": "Kuřecí prsíčko na slovenských haluškách se slaninou, brynzový dip",
-        "cena": 229
-      },
       {
         "nazev": "Marlenka",
         "cena": 69
@@ -138,7 +130,7 @@
         "cena": 84
       }
     ],
-    "polevka": "Dršťková              ",
+    "polevka": "",
     "polevka_cena": 69
   }
 }
