@@ -95,23 +95,23 @@
     },
     {
       "den": "Pátek",
-      "datum": "11. 12.",
-      "polevka": "Valašská kyselice  ",
+      "datum": "18. 12.",
+      "polevka": "Gulášová  ",
       "jidla": [
         {
-          "nazev": "Hovězí guláš s beraním rohem, houskový knedlík / pečivo",
+          "nazev": "Bramborové knedlíky plněné uzeným masem, dušené zelí, cibulka",
           "cena": 145
         },
         {
-          "nazev": "½ kuřecí řízek, ½ vepřový řízek, bramborový salát",
+          "nazev": "Smažené králičí řízečky v parmazánové strouhance, vařený brambor, okurek",
           "cena": 145
         },
         {
-          "nazev": "Vepřová panenka na hříbkových tagliatellích sypaná parmazánem",
+          "nazev": "Krémové dýňové rizoto s vepřovou panenkou sypané parmazánem",
           "cena": 169
         },
         {
-          "nazev": "Steak z jelení kýty na tymiánu a jalovci, opékaný brambor, cibulové chutney",
+          "nazev": "Hovězí rump steak, krémová koňakovo – pepřová omáčka, steakové hranolky",
           "cena": 189
         }
       ]
