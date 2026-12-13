@@ -26,23 +26,23 @@
     },
     {
       "den": "Úterý",
-      "datum": "8. 12.",
-      "polevka": "Slepičí vývar s celestýnskými nudlemi a zeleninou ",
+      "datum": "15. 12.",
+      "polevka": " Kmínová s vejcem, bramborem a topinkou ",
       "jidla": [
         {
-          "nazev": "Pečené kuřecí stehno na slanině, dušená rýže, salát Coleslaw",
+          "nazev": "Jelení kostky na hříbkovém ragů, halušky / houskový knedlík",
           "cena": 145
         },
         {
-          "nazev": "Moravský vrabec, dušené zelí, houskový a bramborový knedlík",
+          "nazev": "Kuřecí a vepřový „Mix grill“(slanina, žampiony, vejce), steakové hranolky",
           "cena": 145
         },
         {
-          "nazev": "Vepř. panenka s krémovou koňakovo-pepřovou omáčkou, americké brambory",
+          "nazev": "Smažený řízek z vepř. panenky po lošticku (tvarůžek, vysočina),vařený brambor, okurek",
           "cena": 169
         },
         {
-          "nazev": "Kovářský masový špíz na sedláckých bramborách, hořčicový dip",
+          "nazev": "Anglický roastbeef, steakové hranolky, tatarská omáčka",
           "cena": 189
         }
       ]
