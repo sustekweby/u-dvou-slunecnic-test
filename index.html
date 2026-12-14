@@ -1110,7 +1110,19 @@ form.addEventListener('submit',e=>{
   const name=document.getElementById('r-name').value.trim(),tel=document.getElementById('r-tel').value.trim();
   ok.hidden=false;
   if(!name||!tel){ok.textContent='Vyplňte prosím jméno a telefon, ať se vám můžeme ozvat.';return}
-  ok.textContent=`Děkujeme, ${name}. V ostrém provozu by rezervace odešla na e-mail restaurace a ta by se ozvala na čísle ${tel}. (Ukázka, nic se neodeslalo.)`;
+  const v=id=>document.getElementById(id).value.trim();
+  const d=v('r-date'),dCz=d?d.split('-').reverse().map(x=>+x).join('. '):'';
+  const btn=form.querySelector('button[type=submit]');
+  const fail=()=>{ok.textContent='Rezervaci se nepodařilo odeslat. Zavolejte nám prosím na 737 234 357, rádi vás zapíšeme.'};
+  btn.disabled=true;ok.textContent='Odesílám…';
+  /* Rezervace odchází přes službu FormSubmit na e-mail restaurace */
+  fetch('https://formsubmit.co/ajax/udvouslunecnic.zlin@seznam.cz',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+    body:JSON.stringify({_subject:`Rezervace z webu: ${name}, ${dCz} ${v('r-time')}, ${v('r-people')} os.`,_template:'table',_captcha:'false',
+      'Jméno':name,'Telefon':tel,'Datum':dCz,'Čas':v('r-time'),'Počet osob':v('r-people'),'Poznámka':v('r-note')||'-'})})
+  .then(r=>r.json()).then(j=>{
+    if(j&&(j.success===true||j.success==='true')){ok.textContent=`Děkujeme, ${name}. Rezervace odešla, ozveme se vám na čísle ${tel}.`;form.reset();try{document.getElementById('r-date').valueAsDate=new Date()}catch(e){}}
+    else fail();
+  }).catch(fail).finally(()=>{btn.disabled=false});
 });
 
 /* Načtení obsahu z administrace */
