@@ -925,6 +925,7 @@ form.res .confirm{grid-column:1/-1;font-size:14px;color:var(--muted);border-left
         <p class="hint">Vyplňte, co víte. Při rezervaci nad 15 osob vám zavoláme a domluvíme se, kde vás usadíme.</p>
         <label>Jméno<input id="r-name" autocomplete="name"></label>
         <label>Telefon<input id="r-tel" type="tel" autocomplete="tel"></label>
+        <label class="full">E-mail<input id="r-email" type="email" autocomplete="email" placeholder="Na tento e-mail vám potvrdíme rezervaci"></label>
         <label>Datum<input id="r-date" type="date"></label>
         <label>Čas<input id="r-time" type="time" value="18:00"></label>
         <label class="full">Počet osob<input id="r-people" type="number" min="1" max="200" value="2"></label>
@@ -1109,7 +1110,9 @@ form.addEventListener('submit',e=>{
   e.preventDefault();
   const name=document.getElementById('r-name').value.trim(),tel=document.getElementById('r-tel').value.trim();
   ok.hidden=false;
-  if(!name||!tel){ok.textContent='Vyplňte prosím jméno a telefon, ať se vám můžeme ozvat.';return}
+  const email=document.getElementById('r-email').value.trim();
+  if(!name||!tel||!email){ok.textContent='Vyplňte prosím jméno, telefon a e-mail, ať vám můžeme rezervaci potvrdit.';return}
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){ok.textContent='Zkontrolujte prosím e-mail, zdá se, že v něm je chyba.';return}
   const v=id=>document.getElementById(id).value.trim();
   const d=v('r-date'),dCz=d?d.split('-').reverse().map(x=>+x).join('. '):'';
   const btn=form.querySelector('button[type=submit]');
@@ -1118,9 +1121,9 @@ form.addEventListener('submit',e=>{
   /* Rezervace odchází přes službu FormSubmit na e-mail restaurace */
   fetch('https://formsubmit.co/ajax/udvouslunecnic.zlin@seznam.cz',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
     body:JSON.stringify({_subject:`Rezervace z webu: ${name}, ${dCz} ${v('r-time')}, ${v('r-people')} os.`,_template:'table',_captcha:'false',
-      'Jméno':name,'Telefon':tel,'Datum':dCz,'Čas':v('r-time'),'Počet osob':v('r-people'),'Poznámka':v('r-note')||'-'})})
+      _replyto:email,'Jméno':name,'Telefon':tel,'E-mail':email,'Datum':dCz,'Čas':v('r-time'),'Počet osob':v('r-people'),'Poznámka':v('r-note')||'-'})})
   .then(r=>r.json()).then(j=>{
-    if(j&&(j.success===true||j.success==='true')){ok.textContent=`Děkujeme, ${name}. Rezervace odešla, ozveme se vám na čísle ${tel}.`;form.reset();try{document.getElementById('r-date').valueAsDate=new Date()}catch(e){}}
+    if(j&&(j.success===true||j.success==='true')){ok.textContent=`Děkujeme, ${name}. Rezervace odešla, potvrzení vám pošleme na ${email}.`;form.reset();try{document.getElementById('r-date').valueAsDate=new Date()}catch(e){}}
     else fail();
   }).catch(fail).finally(()=>{btn.disabled=false});
 });
