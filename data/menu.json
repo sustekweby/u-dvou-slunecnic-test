@@ -72,27 +72,10 @@
     }
   ],
   "vikend": {
-    "datum": "19.12 – 20. 12.",
+    "datum": "26.12. - 27.12.",
     "popis": "Speciality kuchaře na sobotu a neděli. Nabídku zveřejňujeme v sobotu ráno.",
-    "jidla": [
-      {
-        "nazev": "Smažený česnekový řízek z vepřové panenky, šťouchaný brambor, okurek",
-        "cena": 229
-      },
-      {
-        "nazev": "Hovězí flank steak, steakové hranolky, pepřová omáčka ",
-        "cena": 249
-      },
-      {
-        "nazev": "Dort s domácí šlehačkou - dle nabídky",
-        "cena": 69
-      },
-      {
-        "nazev": "Marlenka",
-        "cena": 69
-      }
-    ],
-    "polevka": "Kulajda",
-    "polevka_cena": 69
+    "jidla": [],
+    "polevka": "",
+    "polevka_cena": ""
   }
 }
