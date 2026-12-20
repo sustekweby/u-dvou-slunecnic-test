@@ -1,117 +1,71 @@
 {
-  "tyden": "14. 12. – 18. 12.",
+  "tyden": "21. 12. – 23. 12.",
   "dny": [
     {
       "den": "Pondělí",
-      "datum": "14.12.",
-      "polevka": "Luštěninová",
+      "datum": "21.12.",
+      "polevka": "Maďarská zelná",
       "jidla": [
         {
-          "nazev": "Pikantní kuřecí steak s chilli sweet omáčkou a feferony, americké brambory\t",
+          "nazev": "Marinovaná krkovička s vídeňskou cibulkou, vařený brambor",
           "cena": 145
         },
         {
-          "nazev": "Smažený holandský řízek, bramborová kaše, okurek",
+          "nazev": "Kuřecí nudličky na paprice, rýže/knedlík/těstovina",
           "cena": 145
         },
         {
-          "nazev": "Vepřová panenka „Wellington“(v listovém těstě), grilovaná zelenina, demi glace\t",
+          "nazev": "Vepřový řízek z panenky “Ondráš” (v bramborovém těstíčku), zeleninový salátek s dresinkem",
           "cena": 169
         },
         {
-          "nazev": "Filátko z lososa na čerstvých bylinkách, bramborová kaše",
+          "nazev": "Anglický roastbeef, steakové hranolky, koňakovo-pepřová omáčka",
           "cena": 189
         }
       ]
     },
     {
       "den": "Úterý",
-      "datum": "15. 12.",
-      "polevka": " Kmínová s vejcem, bramborem a topinkou ",
+      "datum": "22. 12.",
+      "polevka": "Hrachová s topinkou",
       "jidla": [
         {
-          "nazev": "Jelení kostky na hříbkovém ragů, halušky / houskový knedlík",
+          "nazev": "Pečené kuřecí stehno “á la kachna”, dušené zelí, houskový a bramborový knedlík",
           "cena": 145
         },
         {
-          "nazev": "Kuřecí a vepřový „Mix grill“(slanina, žampiony, vejce), steakové hranolky",
+          "nazev": "Čevabčiči, vařený brambor, hořčice, cibule",
           "cena": 145
         },
         {
-          "nazev": "Smažený řízek z vepř. panenky po lošticku (tvarůžek, vysočina),vařený brambor, okurek",
+          "nazev": "Vepřová panenka s rokfórovou omáčkou, restované gnocchi",
           "cena": 169
         },
         {
-          "nazev": "Anglický roastbeef, steakové hranolky, tatarská omáčka",
+          "nazev": "Hovězí líčka na bylinkách a červeném víně, hráškovo-bramborové pyré",
           "cena": 189
         }
       ]
     },
     {
       "den": "Středa",
-      "datum": "16. 12.",
-      "polevka": " Česneková s bramborem a uzeninou  ",
+      "datum": "23. 12.",
+      "polevka": " Slepičí vývar s játrovou rýží a zeleninou",
       "jidla": [
         {
-          "nazev": "Smažený květák, vařený brambor, tatarská omáčka",
+          "nazev": "Filetované kuřecí prsíčko na špenátových tagliatellích sypané parmazánem",
           "cena": 145
         },
         {
-          "nazev": "Moravský vrabec, špenát, vařený brambor / bramborový knedlík",
+          "nazev": "Plněný paprikový lusk, rajská omáčka, houskový knedlík/kolínka",
           "cena": 145
         },
         {
-          "nazev": "Svíčková na smetaně, houskový knedlík",
+          "nazev": "Pečená žebra na pivě, salát coleslaw, BBQ dip, chléb",
           "cena": 169
         },
         {
-          "nazev": "\tHovězí líčka na bylinkách a červeném víně, šťouchaný brambor",
-          "cena": 189
-        }
-      ]
-    },
-    {
-      "den": "Čtvrtek",
-      "datum": "17. 12.",
-      "polevka": "   Slepičí vývar se zeleninou a smaženým hráškem   ",
-      "jidla": [
-        {
-          "nazev": "Pražská kuřecí roláda, dušená rýže, salát Coleslaw",
-          "cena": 145
-        },
-        {
-          "nazev": "Koprová omáčka, ½ hovězí maso, ½ vejce, vařený brambor / houskový knedlík",
-          "cena": 145
-        },
-        {
-          "nazev": "Vepřová panenka na grenaille brambůrkách, tzatziki dip",
-          "cena": 169
-        },
-        {
-          "nazev": "Smažený telecí řízek, vařený brambor, okurek",
-          "cena": 189
-        }
-      ]
-    },
-    {
-      "den": "Pátek",
-      "datum": "18. 12.",
-      "polevka": "Gulášová  ",
-      "jidla": [
-        {
-          "nazev": "Bramborové knedlíky plněné uzeným masem, dušené zelí, cibulka",
-          "cena": 145
-        },
-        {
-          "nazev": "Smažené králičí řízečky v parmazánové strouhance, vařený brambor, okurek",
-          "cena": 145
-        },
-        {
-          "nazev": "Krémové dýňové rizoto s vepřovou panenkou sypané parmazánem",
-          "cena": 169
-        },
-        {
-          "nazev": "Hovězí rump steak, krémová koňakovo – pepřová omáčka, steakové hranolky",
+          "nazev": "Argentinský hovězí rump steak, hříbková omáčka, vařený brambor",
           "cena": 189
         }
       ]
