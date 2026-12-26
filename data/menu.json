@@ -74,8 +74,33 @@
   "vikend": {
     "datum": "26.12. - 27.12.",
     "popis": "Speciality kuchaře na sobotu a neděli. Nabídku zveřejňujeme v sobotu ráno.",
-    "jidla": [],
-    "polevka": "",
-    "polevka_cena": ""
+    "jidla": [
+      {
+        "nazev": "Plněný paprikový lusk, rajská omáčka, houskový knedlík / kolínka",
+        "cena": 188
+      },
+      {
+        "nazev": "Vepřová panenka na hříbkovém krémovém rizotu sypaná parmazánem",
+        "cena": 229
+      },
+      {
+        "nazev": "Pečená kachna, dušené zelí, houskový a bramborový knedlík",
+        "cena": 238
+      },
+      {
+        "nazev": "Hovězí striplon steak, vařený brambor, krémová koňakovo - pepřová omáčka",
+        "cena": 269
+      },
+      {
+        "nazev": "Marlenka",
+        "cena": 69
+      },
+      {
+        "nazev": "Dezert s domácí šlehačkou - dle denní nabídky",
+        "cena": 69
+      }
+    ],
+    "polevka": "Česneková s uzeným masem, bramborem a topinkou ",
+    "polevka_cena": 69
   }
 }
