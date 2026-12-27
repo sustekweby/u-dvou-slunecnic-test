@@ -73,7 +73,12 @@
     {
       "den": "Čtvrtek",
       "datum": "31.12.",
-      "polevka": ""
+      "polevka": "",
+      "jidla": [
+        {
+          "nazev": "OTEVŘENO 10:00 - 17:00hod    SILVESTROVSKÉ MENU - dle nabídky"
+        }
+      ]
     }
   ],
   "vikend": {
