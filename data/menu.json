@@ -3,23 +3,23 @@
   "dny": [
     {
       "den": "Pondělí",
-      "datum": "21.12.",
-      "polevka": "Maďarská zelná",
+      "datum": "28.12.",
+      "polevka": "Hrstková",
       "jidla": [
         {
-          "nazev": "Marinovaná krkovička s vídeňskou cibulkou, vařený brambor",
+          "nazev": "Slovenské halušky s brynzou a slaninou, hlávkový salátek ",
           "cena": 145
         },
         {
-          "nazev": "Kuřecí nudličky na paprice, rýže/knedlík/těstovina",
+          "nazev": "Kuřecí soté na česneku(smetana, pórek, žampiony), rýže / knedlík / těstovina",
           "cena": 145
         },
         {
-          "nazev": "Vepřový řízek z panenky “Ondráš” (v bramborovém těstíčku), zeleninový salátek s dresinkem",
+          "nazev": "Vepřová panenka na špekových fazolkách, steakové hranolky",
           "cena": 169
         },
         {
-          "nazev": "Anglický roastbeef, steakové hranolky, koňakovo-pepřová omáčka",
+          "nazev": "Pečená kachna, dušené zelí, houskový knedlík",
           "cena": 189
         }
       ]
