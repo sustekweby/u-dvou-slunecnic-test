@@ -1,5 +1,5 @@
 {
-  "tyden": "21. 12. – 23. 12.",
+  "tyden": "28. 12. – 1. 1.",
   "dny": [
     {
       "den": "Pondělí",
@@ -26,81 +26,61 @@
     },
     {
       "den": "Úterý",
-      "datum": "22. 12.",
-      "polevka": "Hrachová s topinkou",
+      "datum": "29. 12.",
+      "polevka": "Jihočeská kulajda",
       "jidla": [
         {
-          "nazev": "Pečené kuřecí stehno “á la kachna”, dušené zelí, houskový a bramborový knedlík",
+          "nazev": "Boloňské lasagne sypané parmazánem",
           "cena": 145
         },
         {
-          "nazev": "Čevabčiči, vařený brambor, hořčice, cibule",
+          "nazev": "Jelení guláš s červenou cibulkou, houskový knedlík / pečivo ",
           "cena": 145
         },
         {
-          "nazev": "Vepřová panenka s rokfórovou omáčkou, restované gnocchi",
+          "nazev": "Vepřová panenka na hříbkovém ragů, opékaný brambor",
           "cena": 169
         },
         {
-          "nazev": "Hovězí líčka na bylinkách a červeném víně, hráškovo-bramborové pyré",
+          "nazev": "Anglický roastbeef, vařený brambor, tatarka",
           "cena": 189
         }
       ]
     },
     {
       "den": "Středa",
-      "datum": "23. 12.",
-      "polevka": " Slepičí vývar s játrovou rýží a zeleninou",
+      "datum": "30. 12.",
+      "polevka": " Slepičí vývar s nudlemi a zeleninou",
       "jidla": [
         {
-          "nazev": "Filetované kuřecí prsíčko na špenátových tagliatellích sypané parmazánem",
+          "nazev": "Moravský vrabec, dušené zelí, houskový a bramborový knedlík",
           "cena": 145
         },
         {
-          "nazev": "Plněný paprikový lusk, rajská omáčka, houskový knedlík/kolínka",
+          "nazev": "Kuřecí prsíčko s mozzarellou a rajčátky, americké brambory, rajčatový salsa dip",
           "cena": 145
         },
         {
-          "nazev": "Pečená žebra na pivě, salát coleslaw, BBQ dip, chléb",
+          "nazev": "Svíčková na smetaně, houskový knedlík",
           "cena": 169
         },
         {
-          "nazev": "Argentinský hovězí rump steak, hříbková omáčka, vařený brambor",
+          "nazev": "Hovězí líčka na bramborovo - karotkovém pyré",
           "cena": 189
         }
       ]
+    },
+    {
+      "den": "Čtvrtek",
+      "datum": "31.12.",
+      "polevka": "OTEVŘENO 10:00 - 17:00 hod   SILVESTROVSKÉ MENU - dle nabídky "
     }
   ],
   "vikend": {
-    "datum": "26.12. - 27.12.",
+    "datum": "2.1. -3.1.",
     "popis": "Speciality kuchaře na sobotu a neděli. Nabídku zveřejňujeme v sobotu ráno.",
-    "jidla": [
-      {
-        "nazev": "Plněný paprikový lusk, rajská omáčka, houskový knedlík / kolínka",
-        "cena": 189
-      },
-      {
-        "nazev": "Vepřová panenka na hříbkovém krémovém rizotu sypaná parmazánem",
-        "cena": 229
-      },
-      {
-        "nazev": "Pečená kachna, dušené zelí, houskový a bramborový knedlík",
-        "cena": 239
-      },
-      {
-        "nazev": "Hovězí striplon steak, vařený brambor, krémová koňakovo - pepřová omáčka",
-        "cena": 269
-      },
-      {
-        "nazev": "Marlenka",
-        "cena": 69
-      },
-      {
-        "nazev": "Dezert s domácí šlehačkou - dle denní nabídky",
-        "cena": 69
-      }
-    ],
-    "polevka": "Česneková s uzeným masem, bramborem a topinkou ",
+    "jidla": [],
+    "polevka": "",
     "polevka_cena": 69
   }
 }
