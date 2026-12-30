@@ -81,7 +81,7 @@
       ]
     },
     {
-      "den": "Pátek",
+      "den": "Čtvrtek",
       "datum": "31.12.",
       "polevka": "Hrstková",
       "jidla": [
@@ -98,6 +98,11 @@
           "cena": 209
         }
       ]
+    },
+    {
+      "den": "Pátek",
+      "datum": "1.1. ",
+      "polevka": "ZAVŘENO"
     }
   ],
   "vikend": {
