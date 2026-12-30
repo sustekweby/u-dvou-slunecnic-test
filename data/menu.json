@@ -79,6 +79,25 @@
           "nazev": "OTEVŘENO 10:00 - 17:00hod    SILVESTROVSKÉ MENU - dle nabídky"
         }
       ]
+    },
+    {
+      "den": "Pátek",
+      "datum": "31.12.",
+      "polevka": "Hrstková",
+      "jidla": [
+        {
+          "nazev": "Krémové kuřecí rizoto se zeleninou sypané sýrem, okurek",
+          "cena": 179
+        },
+        {
+          "nazev": "Jelení guláš s červenou cibulkou, houskový knedlík / restované halušky",
+          "cena": 199
+        },
+        {
+          "nazev": "Filetovaná vepřová panenka, čočka na kyselo, sázené vejce, cibulka, chléb",
+          "cena": 215
+        }
+      ]
     }
   ],
   "vikend": {
