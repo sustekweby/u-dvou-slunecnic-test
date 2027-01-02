@@ -1125,10 +1125,9 @@ form.addEventListener('submit',e=>{
   const v=id=>document.getElementById(id).value.trim();
   const d=v('r-date'),dCz=d?d.split('-').reverse().map(x=>+x).join('. '):'';
   const btn=form.querySelector('button[type=submit]');
-  const fields={_subject:`Rezervace z webu: ${name}, ${dCz} ${v('r-time')}, ${v('r-people')} os.`,_template:'table',_captcha:'false',
-    _replyto:email,'Jméno':name,'Telefon':tel,'E-mail':email,'Datum':dCz,'Čas':v('r-time'),'Počet osob':v('r-people'),'Poznámka':v('r-note')||'-'};
-  /* Když rychlé odeslání selže, pošleme rezervaci klasicky (stránka se na chvíli přepne a vrátí zpět) */
-  /* Služba FormSubmit přestala fungovat (12/2026). Když odeslání selže, nabídneme hostovi e-mail nebo telefon. */
+  const fields={access_key:'9ce982cb-cd13-48ef-af7a-00bf6edfb4d6',subject:`Rezervace z webu: ${name}, ${dCz} ${v('r-time')}, ${v('r-people')} os.`,from_name:'Web U Dvou slunečnic',
+    replyto:email,'Jméno':name,'Telefon':tel,'E-mail':email,'Datum':dCz,'Čas':v('r-time'),'Počet osob':v('r-people'),'Poznámka':v('r-note')||'-'};
+  /* Když odeslání selže, nabídneme hostovi e-mail nebo telefon. */
   const fail=(why)=>{try{console.warn('Rezervace se neodeslala:',why)}catch(e){}
     ok.classList.remove('sending');btn.disabled=false;
     const body=`Dobrý den,\nrád(a) bych si rezervoval(a) stůl.\n\nJméno: ${name}\nTelefon: ${tel}\nE-mail: ${email}\nDatum: ${dCz}\nČas: ${v('r-time')}\nPočet osob: ${v('r-people')}\nPoznámka: ${v('r-note')||'-'}\n`;
@@ -1138,8 +1137,8 @@ form.addEventListener('submit',e=>{
     const c=document.createElement('a');c.href='tel:+420737234357';c.className='btn';c.style.cssText='margin-top:8px;border:2px solid var(--forest,#1f4d3a);color:var(--forest,#1f4d3a);background:transparent';c.textContent='Zavolat 737 234 357';
     ok.append(t,a,c);};
   btn.disabled=true;ok.classList.add('sending');ok.scrollIntoView({behavior:'smooth',block:'center'});ok.textContent='Odesílám rezervaci… Vydržte prosím chvilku a stránku nezavírejte. Dáme vám vědět, až odejde.';
-  /* Rezervace odchází přes službu FormSubmit na e-mail restaurace */
-  fetch('https://formsubmit.co/ajax/udvouslunecnic.zlin@seznam.cz',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+  /* Rezervace odchází přes službu Web3Forms na e-mail restaurace */
+  fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
     body:JSON.stringify(fields),signal:(window.AbortSignal&&AbortSignal.timeout)?AbortSignal.timeout(20000):undefined})
   .then(r=>r.json()).then(j=>{
     if(j&&(j.success===true||j.success==='true')){ok.classList.remove('sending');ok.textContent=`Děkujeme, ${name}. Rezervace odešla, potvrzení vám pošleme na ${email}.`;form.reset();try{document.getElementById('r-date').valueAsDate=new Date()}catch(e){}}
