@@ -385,6 +385,10 @@ form.res .full{grid-column:1/-1}
 form.res input,form.res select,form.res textarea{font:inherit;font-weight:500;padding:12px 14px;border:1px solid var(--line);border-radius:4px;background:#fff;color:var(--ink);width:100%}
 form.res textarea{min-height:84px;resize:vertical}
 .ok{grid-column:1/-1;background:var(--cream);border-left:3px solid var(--gold);padding:12px 14px;font-weight:600}
+.ok.sending{background:#fff4d6;border:2px solid var(--gold);border-left-width:6px;font-size:17px;padding:16px 18px;animation:okpulse 1.4s ease-in-out infinite}
+.ok.sending::before{content:'⏳ ';}
+@keyframes okpulse{50%{box-shadow:0 0 0 6px rgba(201,160,60,.25)}}
+@media (prefers-reduced-motion:reduce){.ok.sending{animation:none}}
 /* iPhone: pole data a času jinak přetékají a mají jinou výšku */
 form.res input,form.res select{min-height:50px;min-width:0;max-width:100%;display:block;-webkit-appearance:none;appearance:none}
 form.res select{background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 14px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:38px}
@@ -910,7 +914,7 @@ form.res .confirm{grid-column:1/-1;font-size:14px;color:var(--muted);border-left
           <dt>Telefon</dt><dd>737 234 357</dd>
           <dt>E-mail</dt><dd>udvouslunecnic.zlin@seznam.cz</dd>
           <dt>Facebook</dt><dd>U Dvou slunečnic</dd>
-          <dt>Provozovatel</dt><dd>JUVAREST, s.r.o.</dd>
+          <dt>Provozovatel</dt><dd>JUVAREST, s.r.o.<br><span style="font-size:.9em;opacity:.85">IČO 26921766, Sokolská 5147, 760 01 Zlín</span></dd>
         </dl>
         <div class="hours" id="hoursBox">
           <div><span>Neděle–čtvrtek</span><b>10:30–23:00</b></div>
@@ -935,6 +939,7 @@ form.res .confirm{grid-column:1/-1;font-size:14px;color:var(--muted);border-left
         <label class="full">Poznámka<textarea id="r-note" placeholder="Např. chceme sedět v pivnici, na salonku nebo na zahrádce, dětská židlička, přijdeme se psem…"></textarea></label>
         <button class="btn btn-forest" type="submit">Odeslat rezervaci</button>
         <p class="confirm full">Rezervace platí až po potvrzení restaurací. Ozveme se vám co nejdřív.</p>
+        <p class="full" style="font-size:13px;color:var(--muted);margin:0">Odesláním souhlasíte, že vaše jméno, telefon a e-mail použijeme pouze k vyřízení rezervace. Údaje nepředáváme dalším osobám. Správcem je JUVAREST, s.r.o., IČO 26921766.</p>
         <div class="ok" id="ok" role="status" hidden></div>
       </form>
     </div>
@@ -946,7 +951,7 @@ form.res .confirm{grid-column:1/-1;font-size:14px;color:var(--muted);border-left
 <footer>
   <div class="wrap">
     <span style="display:flex;gap:12px;align-items:center"><img src="img/logo.jpg" alt="">© 2026 Restaurace a pivnice U Dvou slunečnic · Sokolská 5147, Zlín</span>
-    <span>www.udvouslunecnic.cz</span>
+    <span>Provozovatel: JUVAREST, s.r.o. · IČO 26921766 · www.udvouslunecnic.cz</span>
   </div>
 </footer>
 
@@ -1109,6 +1114,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLb()});
 
 const form=document.getElementById('rezervace'),ok=document.getElementById('ok');
 try{document.getElementById('r-date').valueAsDate=new Date()}catch(e){}
+if(/[?&]rezervace=ok/.test(location.search)){ok.hidden=false;ok.textContent='Děkujeme, rezervace odešla. Potvrdíme vám ji co nejdřív.';try{history.replaceState(null,'',location.pathname+'#rezervace')}catch(e){}}
 form.addEventListener('submit',e=>{
   e.preventDefault();
   const name=document.getElementById('r-name').value.trim(),tel=document.getElementById('r-tel').value.trim();
@@ -1119,16 +1125,24 @@ form.addEventListener('submit',e=>{
   const v=id=>document.getElementById(id).value.trim();
   const d=v('r-date'),dCz=d?d.split('-').reverse().map(x=>+x).join('. '):'';
   const btn=form.querySelector('button[type=submit]');
-  const fail=()=>{ok.textContent='Rezervaci se nepodařilo odeslat. Zavolejte nám prosím na 737 234 357, rádi vás zapíšeme.'};
-  btn.disabled=true;ok.textContent='Odesílám…';
+  const fields={_subject:`Rezervace z webu: ${name}, ${dCz} ${v('r-time')}, ${v('r-people')} os.`,_template:'table',_captcha:'false',
+    _replyto:email,'Jméno':name,'Telefon':tel,'E-mail':email,'Datum':dCz,'Čas':v('r-time'),'Počet osob':v('r-people'),'Poznámka':v('r-note')||'-'};
+  /* Když rychlé odeslání selže, pošleme rezervaci klasicky (stránka se na chvíli přepne a vrátí zpět) */
+  const fail=(why)=>{try{console.warn('Rezervace AJAX selhal:',why)}catch(e){}
+    ok.textContent='Ještě chvilku, rezervaci dokončujeme… Stránku prosím nezavírejte.';
+    const f=document.createElement('form');f.method='POST';f.action='https://formsubmit.co/udvouslunecnic.zlin@seznam.cz';f.style.display='none';
+    const all=Object.assign({},fields,{_next:location.origin+location.pathname+'?rezervace=ok#rezervace'});
+    for(const k in all){const i=document.createElement('input');i.type='hidden';i.name=k;i.value=all[k];f.appendChild(i)}
+    document.body.appendChild(f);f.submit();};
+  btn.disabled=true;ok.classList.add('sending');ok.scrollIntoView({behavior:'smooth',block:'center'});ok.textContent='Odesílám rezervaci… Vydržte prosím chvilku a stránku nezavírejte. Může to trvat až půl minuty, dáme vám vědět, až odejde.';
   /* Rezervace odchází přes službu FormSubmit na e-mail restaurace */
   fetch('https://formsubmit.co/ajax/udvouslunecnic.zlin@seznam.cz',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
-    body:JSON.stringify({_subject:`Rezervace z webu: ${name}, ${dCz} ${v('r-time')}, ${v('r-people')} os.`,_template:'table',_captcha:'false',
-      _replyto:email,'Jméno':name,'Telefon':tel,'E-mail':email,'Datum':dCz,'Čas':v('r-time'),'Počet osob':v('r-people'),'Poznámka':v('r-note')||'-'})})
+    body:JSON.stringify(fields),signal:(window.AbortSignal&&AbortSignal.timeout)?AbortSignal.timeout(45000):undefined})
   .then(r=>r.json()).then(j=>{
-    if(j&&(j.success===true||j.success==='true')){ok.textContent=`Děkujeme, ${name}. Rezervace odešla, potvrzení vám pošleme na ${email}.`;form.reset();try{document.getElementById('r-date').valueAsDate=new Date()}catch(e){}}
-    else fail();
-  }).catch(fail).finally(()=>{btn.disabled=false});
+    if(j&&(j.success===true||j.success==='true')){ok.classList.remove('sending');ok.textContent=`Děkujeme, ${name}. Rezervace odešla, potvrzení vám pošleme na ${email}.`;form.reset();try{document.getElementById('r-date').valueAsDate=new Date()}catch(e){}}
+    else {fail(j);return}
+    btn.disabled=false;
+  }).catch(e=>fail(e));
 });
 
 /* Načtení obsahu z administrace */
