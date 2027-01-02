@@ -98,8 +98,25 @@
   "vikend": {
     "datum": "2.1. -3.1.",
     "popis": "Speciality kuchaře na sobotu a neděli. Nabídku zveřejňujeme v sobotu ráno.",
-    "jidla": [],
-    "polevka": "",
+    "jidla": [
+      {
+        "nazev": "Vepřová kotleta na žampionech, zámecké grenaille brambůrky / dušená rýže ",
+        "cena": 189
+      },
+      {
+        "nazev": "Vepřová žebra na pivě a medu, rajčatovo cibulový salsa dip, křupavá bageta",
+        "cena": 229
+      },
+      {
+        "nazev": "Marlenka",
+        "cena": 69
+      },
+      {
+        "nazev": "Dezert - dle nabídky ",
+        "cena": 69
+      }
+    ],
+    "polevka": "Hrstková",
     "polevka_cena": 69
   }
 }
